@@ -2,17 +2,17 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Giro — Painéis de vendas para lojistas | Taboão da Serra e Sorocaba, SP</title>
-<meta name="description" content="Transformamos as planilhas da sua loja em um painel no celular: o que encalhou, o que vai faltar, quem vende mais e qual dia dá lucro. Sem trocar de sistema.">
+<title>Giro — Painéis de vendas para lojistas em todo o Brasil</title>
+<meta name="description" content="Transformamos as planilhas da sua loja em um painel no celular: o que encalhou, o que vai faltar e quem vende mais. Para todo o Brasil, sem trocar de sistema.">
 <meta name="theme-color" content="#07080A">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Giro — Estoque parado é dinheiro dormindo">
-<meta property="og:description" content="Painéis de vendas para lojistas, feitos a partir das planilhas que você já usa. Diagnóstico grátis.">
+<meta property="og:description" content="Painéis de vendas para lojistas de todo o Brasil, feitos a partir das planilhas que você já usa. Diagnóstico grátis.">
 <meta property="og:site_name" content="Giro">
 <meta property="og:image" content="https://marcos7ut.github.io/Giro/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:url" content="https://marcos7ut.github.io/Giro/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Giro — Estoque parado é dinheiro dormindo">
-<meta name="twitter:description" content="Painéis de vendas para lojistas, feitos a partir das planilhas que você já usa. Diagnóstico grátis.">
+<meta name="twitter:description" content="Painéis de vendas para lojistas de todo o Brasil, feitos a partir das planilhas que você já usa. Diagnóstico grátis.">
 <meta name="twitter:image" content="https://marcos7ut.github.io/Giro/og-image.jpg">
 <link rel="canonical" href="https://marcos7ut.github.io/Giro/">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -33,21 +33,87 @@
       "@type": "ProfessionalService",
       "@id": "https://marcos7ut.github.io/Giro/#negocio",
       "name": "Giro",
-      "description": "Painéis de vendas para lojistas, feitos a partir das planilhas que a loja já usa.",
+      "description": "Painéis de vendas para lojistas de todo o Brasil, feitos a partir das planilhas que a loja já usa. Atendimento a distância para qualquer cidade; treinamento presencial em Taboão da Serra e Sorocaba (SP).",
       "url": "https://marcos7ut.github.io/Giro/",
       "logo": "https://marcos7ut.github.io/Giro/icon-512.png",
       "image": "https://marcos7ut.github.io/Giro/og-image.jpg",
       "email": "marcos7ut@gmail.com",
-      "priceRange": "R$ 49,90 – R$ 3.990",
+      "telephone": "+55 11 95481-0927",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55 11 95481-0927",
+        "contactType": "atendimento ao cliente",
+        "areaServed": "BR",
+        "availableLanguage": "pt-BR"
+      },
+      "priceRange": "R$ 37,42 – R$ 3.990",
       "areaServed": [
-        { "@type": "City", "name": "Taboão da Serra" },
-        { "@type": "City", "name": "Sorocaba" },
-        { "@type": "Country", "name": "Brasil" }
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        {
+          "@type": "City",
+          "name": "Taboão da Serra"
+        },
+        {
+          "@type": "City",
+          "name": "Sorocaba"
+        }
       ],
-      "address": { "@type": "PostalAddress", "addressLocality": "Taboão da Serra", "addressRegion": "SP", "addressCountry": "BR" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Taboão da Serra",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
       "founder": [
-        { "@type": "Person", "name": "Marcos Lima" },
-        { "@type": "Person", "name": "Fernando Henrique" }
+        {
+          "@type": "Person",
+          "name": "Marcos Lima"
+        },
+        {
+          "@type": "Person",
+          "name": "Fernando Henrique"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "Giro App — Mensal",
+          "price": "49.90",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Giro App — Semestral",
+          "price": "249.00",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Giro App — Anual",
+          "price": "449.00",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Painel sob medida — 1 loja",
+          "price": "1990.00",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Painel sob medida — até 3 lojas",
+          "price": "3990.00",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Acompanhamento mensal do painel sob medida",
+          "price": "197.00",
+          "priceCurrency": "BRL"
+        }
       ]
     },
     {
@@ -57,19 +123,125 @@
       "operatingSystem": "Web",
       "url": "https://marcos7ut.github.io/Giro/app/",
       "offers": [
-        { "@type": "Offer", "name": "Mensal", "price": "49.90", "priceCurrency": "BRL" },
-        { "@type": "Offer", "name": "Semestral", "price": "249.00", "priceCurrency": "BRL" },
-        { "@type": "Offer", "name": "Anual", "price": "449.00", "priceCurrency": "BRL" }
+        {
+          "@type": "Offer",
+          "name": "Mensal",
+          "price": "49.90",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Semestral",
+          "price": "249.00",
+          "priceCurrency": "BRL"
+        },
+        {
+          "@type": "Offer",
+          "name": "Anual",
+          "price": "449.00",
+          "priceCurrency": "BRL"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Preciso ter um sistema de vendas?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Uma planilha de vendas já basta para começar: produtos parados e ranking de vendas saem dela. Lucro e margem pedem os custos; validade pede a coluna de validade; previsão de falta pede o estoque; clientes sumidos pedem nome e telefone do cliente. Se você tiver um sistema, usamos o relatório exportado dele." } },
-        { "@type": "Question", "name": "Minha planilha é uma bagunça. Serve?", "acceptedAnswer": { "@type": "Answer", "text": "Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher." } },
-        { "@type": "Question", "name": "Meus dados ficam seguros?", "acceptedAnswer": { "@type": "Answer", "text": "O painel abre só com o seu login. Suas planilhas ficam guardadas no Supabase e só são acessadas por você e, quando necessário para suporte ou diagnóstico, pelos sócios do Giro. Não vendemos seus dados. Você pode pedir cópia e exclusão, como prevê a LGPD." } },
-        { "@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": { "@type": "Answer", "text": "O diagnóstico grátis sai em até 48 horas úteis depois que a planilha chega. O painel sob medida fica pronto entre 7 e 15 dias úteis, contados da entrega da planilha completa." } },
-        { "@type": "Question", "name": "Como funciona o teste grátis do app?", "acceptedAnswer": { "@type": "Answer", "text": "Você coloca seu e-mail, recebe um código de acesso e já entra (confira também a caixa de spam). São 7 dias com tudo liberado, sem cartão. No 8º dia o acesso pausa e nada é cobrado; suas planilhas continuam guardadas. Para continuar, assine dentro do app por Pix ou cartão de crédito ou débito: a liberação acontece em até 1 dia útil após a confirmação do pagamento, sem renovação automática." } }
+        {
+          "@type": "Question",
+          "name": "Preciso ter um sistema de vendas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Uma planilha de vendas já basta para começar: produtos parados, ranking de vendas e melhor dia saem dela. Cada leitura a mais pede um dado a mais — lucro e margem pedem os custos; validade vencendo pede a coluna de validade; o que vai faltar pede o estoque atual; clientes sumidos pedem nome e telefone do cliente. Se você tiver um sistema, usamos o relatório exportado dele."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Minha planilha é uma bagunça. Serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher. Se faltar algum dado importante, a gente avisa o que faltou em vez de inventar número."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o diagnóstico grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você manda a planilha pelo WhatsApp (Excel, CSV ou planilha do Google Planilhas exportada, até 10 MB) e recebe em até 48 horas úteis os 3 principais achados, por mensagem. Antes de enviar, retire senhas, dados bancários, CPF e telefones que não sejam necessários. A planilha é usada só para o diagnóstico, acessada só pelos sócios do Giro e apagada em até 30 dias depois do resultado — ou antes, se você pedir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Meus dados ficam seguros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O painel abre só com o seu login. As planilhas ficam guardadas no Supabase (serviço de banco de dados) e só são acessadas por você e, quando necessário para suporte ou diagnóstico, pelos sócios do Giro. Não vendemos seus dados. Você pode pedir uma cópia e a exclusão a qualquer momento, como prevê a LGPD — os detalhes estão em privacidade e termos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o teste grátis do app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você coloca seu e-mail, recebe um código de acesso e já entra — confira também spam e promoções. São 7 dias com tudo liberado, sem cartão. No 8º dia o acesso pausa, nada é cobrado e suas planilhas continuam guardadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como pago depois do teste? Posso assinar direto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode assinar direto, sem passar pelo teste: escolha o período nos planos e toque em “Assinar”. Dentro do app, o pagamento é por Pix ou cartão de crédito ou débito, pelo link de pagamento; depois de pagar, toque em “Já paguei — avisar o Giro”. A liberação acontece em até 1 dia útil após a confirmação do pagamento, e você recebe a confirmação por e-mail ou WhatsApp. Quem começa pelo teste paga do mesmo jeito quando os 7 dias acabam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Renova sozinho? Como cancelo? E reembolso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há renovação automática em nenhum plano: cancelar é simplesmente não renovar, sem multa e sem precisar avisar, e o acesso vale até o fim do período já pago. Se desistir em até 7 dias corridos da confirmação do pagamento, devolvemos o valor integral pelo mesmo meio de pagamento. Depois desse prazo, não há reembolso proporcional — o acesso segue até o fim do período — exceto se o Giro não entregar o que foi contratado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como são as 5 vagas de lançamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os 5 primeiros lojistas que fecharem o painel sob medida, na ordem de fechamento, pagam 30% a menos. A vaga se confirma no fechamento, não na conversa. Se depois você quiser contar como foi, a gente publica com a sua autorização — mas o depoimento é opcional: quem não quiser, mantém o desconto do mesmo jeito."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é o treinamento do painel sob medida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Presencial, na sua loja, em Taboão da Serra e Sorocaba (1 hora para 1 loja; 2 horas para mais de uma). Mostramos como lançar as vendas, como ler o painel e o que fazer com cada número, e você fica com um vídeo e um guia em PDF. Fora dessas cidades, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O diagnóstico grátis sai em até 48 horas úteis depois que a planilha chega. O painel sob medida fica pronto entre 7 e 15 dias úteis, contados da entrega da planilha completa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre o painel sob medida e o Giro App?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No painel sob medida, a gente organiza a sua planilha, monta o painel e treina você na loja (R$ 1.990 para 1 loja; R$ 3.990 para até 3 lojas). O Giro App é o caminho rápido: você mesmo sobe a planilha e vê os números em minutos, por R$ 49,90 por mês, ou menos nos planos semestral e anual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Atendem a minha cidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estamos em Taboão da Serra e Sorocaba (SP). O diagnóstico, o app e o painel funcionam a distância para qualquer cidade; o treinamento presencial é nessas duas cidades, e fora delas combinamos vídeo ou deslocamento antes de fechar."
+          }
+        }
       ]
     }
   ]
@@ -83,14 +255,14 @@
 <meta name="application-name" content="Giro">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#07080A;--ink-2:#0E1013;--ink-3:#15181D;--ink-4:#1F232A;--line-d:rgba(255,255,255,.09);
   --paper:#F3F0EA;--card:#FFFFFF;--line-l:#E7E2D9;--line-l2:#F0EBE2;
   --tx-d:#F4F2EE;--mu-d:#A1A1AA;--mu-d2:#85858E;--tx-l:#17140F;--mu-l:#6B645B;
-  --em:#34D399;--em-l:#6EE7B7;--em-d:#047857;--am:#FBBF24;--am-d:#B45309;--ro:#FB7185;--ro-d:#BE123C;--in:#4338CA;
-  --serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Geist Mono',ui-monospace,monospace;
+  --em:#34D399;--em-l:#6EE7B7;--em-d:#047857;--am:#FBBF24;--am-d:#92400E;--ro:#FB7185;--ro-d:#BE123C;--in:#4338CA;
+  --serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
   --ease:cubic-bezier(.22,1,.36,1);--wrap:1280px;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -107,7 +279,10 @@ h1,h2,h3{text-wrap:balance}p,li,summary{text-wrap:pretty}
 .h2{font-weight:500;font-size:clamp(34px,4.4vw,60px);line-height:1.04;letter-spacing:-.03em}
 .lead{font-size:18px;line-height:1.6}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-:focus-visible{outline:2px solid var(--am);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px;box-shadow:0 0 0 6px rgba(23,20,15,.85)}
+/* pular para o conteúdo (teclado/leitor de tela) */
+.skip{position:absolute;left:16px;top:-80px;z-index:80;background:var(--am);color:var(--tx-l);font-weight:600;padding:12px 20px;border-radius:999px;text-decoration:none;transition:top .25s}
+.skip:focus-visible{top:14px}
 
 /* revelação ao rolar */
 .js [data-reveal]{opacity:0;transform:translateY(26px);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
@@ -122,8 +297,6 @@ h1,h2,h3{text-wrap:balance}p,li,summary{text-wrap:pretty}
 @media (hover:hover){.btn-amber:hover{box-shadow:0 12px 30px rgba(251,191,36,.3)}}
 .btn-ghost{border:1px solid rgba(255,255,255,.16);color:var(--tx-d);background:transparent}
 @media (hover:hover){.btn-ghost:hover{background:rgba(255,255,255,.06)}}
-.btn-line{border:1px solid var(--tx-l);color:var(--tx-l);background:transparent}
-@media (hover:hover){.btn-line:hover{background:var(--tx-l);color:var(--paper)}}
 @property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
 .shine{padding:1.5px;border-radius:999px;background:conic-gradient(from var(--ang),rgba(255,255,255,.1) 0deg,rgba(255,255,255,.1) 230deg,var(--am) 290deg,var(--em) 330deg,rgba(255,255,255,.1) 360deg);animation:spinAng 3.4s linear infinite;display:inline-flex;text-decoration:none;transition:box-shadow .3s}
 @media (hover:hover){.shine:hover{box-shadow:0 0 40px rgba(52,211,153,.32)}}
@@ -131,14 +304,14 @@ h1,h2,h3{text-wrap:balance}p,li,summary{text-wrap:pretty}
 @keyframes spinAng{to{--ang:360deg}}
 
 /* NAV */
-.nav-wrap{position:sticky;top:0;z-index:40;padding:14px 16px 0;transition:transform .45s var(--ease)}
-.nav-wrap.up{transform:translateY(-110%)}
+.nav-wrap{position:sticky;top:0;z-index:40;padding:14px 16px 0;transition:transform .45s var(--ease),visibility 0s}
+.nav-wrap.up{transform:translateY(-110%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
 .nav{position:relative;max-width:var(--wrap);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 8px 8px 20px;border:1px solid var(--line-d);border-radius:999px;background:rgba(7,8,10,.72);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);overflow:hidden}
 .nav-prog{position:absolute;left:28px;right:28px;bottom:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--em),var(--am));transform-origin:left;transform:scaleX(0);opacity:.9}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:21px;letter-spacing:-.03em}
 .brand b{color:var(--em);font-weight:600}
 .nav-links{position:relative;display:flex;gap:2px;font-size:15px;padding:4px;border-radius:999px}
-.nav-links a{position:relative;z-index:1;color:var(--mu-d);text-decoration:none;padding:8px 14px;border-radius:999px;transition:color .25s}
+.nav-links a{position:relative;z-index:1;color:var(--mu-d);text-decoration:none;padding:12px 14px;border-radius:999px;transition:color .25s}
 @media (hover:hover){.nav-links a:hover{color:var(--tx-d)}}
 .nav-links a.on{color:var(--tx-d)}
 .nav-pill{position:absolute;z-index:0;top:4px;height:calc(100% - 8px);border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);transition:left .45s var(--ease),width .45s var(--ease),opacity .3s;opacity:0}
@@ -156,7 +329,7 @@ h1,h2,h3{text-wrap:balance}p,li,summary{text-wrap:pretty}
 .sheet-links{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-direction:column;flex:1;overflow-y:auto}
 .sheet-links a{display:flex;align-items:baseline;gap:16px;padding:15px 8px;border-bottom:1px solid rgba(255,255,255,.07);text-decoration:none;opacity:0;transform:translateY(14px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
 .sheet-m.open .sheet-links a{opacity:1;transform:none}
-.sheet-links .n{font-family:var(--mono);font-size:12px;color:var(--em);width:22px;flex:none}
+.sheet-links .n{font-family:var(--mono);font-size:12.5px;color:var(--em);width:22px;flex:none}
 .sheet-links b{display:block;font-size:26px;font-weight:500;letter-spacing:-.02em;color:var(--tx-d)}
 .sheet-links small{display:block;font-size:14px;color:var(--mu-d);margin-top:2px}
 .sheet-links a.on b{color:var(--em)}
@@ -194,18 +367,18 @@ body.lock{overflow:hidden}
 .ring-dash{inset:20%;border:1px dashed rgba(255,255,255,.18);animation:rot 34s linear infinite reverse}
 @keyframes rot{to{transform:rotate(360deg)}}
 .core{position:absolute;inset:27%;border-radius:50%;background:radial-gradient(circle at 50% 32%,#171A20,#0B0C0F 70%);border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:8px}
-.core small{font-size:11px;letter-spacing:.16em;color:var(--mu-d);font-weight:500}
+.core small{font-size:12px;letter-spacing:.16em;color:var(--mu-d);font-weight:500}
 .core strong{font-size:clamp(23px,3vw,34px);font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .core em{font-style:normal;font-size:13px;color:var(--em);font-weight:500}
-.core i{font-style:normal;font-size:11px;color:var(--mu-d2)}
+.core i{font-style:normal;font-size:12px;color:var(--mu-d2)}
 .orbit{position:absolute;inset:0;animation:rot 46s linear infinite}
 .slot{position:absolute;inset:0}
 .slot>div{position:absolute;top:0;left:50%}
 .chip{display:flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(14,16,19,.92);border:1px solid;border-radius:999px;padding:8px 14px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.5);animation:rot 46s linear infinite reverse}
 .chip b{width:8px;height:8px;border-radius:50%;flex:none}
 .cs,.emc{display:none}
-.dial-note{display:none;font-size:11px;color:var(--mu-d2);text-align:center;margin-top:-4px}
-@media (max-width:640px){.hero-in{padding-top:56px;padding-bottom:44px;gap:24px}.dial{width:min(76vw,330px);margin:14px 0}.core small{font-size:9px;letter-spacing:.12em}.core strong{font-size:21px}.core em{font-size:11px}.core i{display:none}.dial-note{display:block}.slot{inset:9%}.core{inset:27%}.core strong{font-size:20px}.core em{font-size:10.5px}.cl{display:none}.cs{display:inline}.ems{display:none}.emc{display:inline}.step{flex-wrap:wrap}.step em{margin-left:56px}}
+.dial-note{display:none;font-size:12.5px;color:var(--mu-d2);text-align:center;margin-top:-4px}
+@media (max-width:640px){.hero-in{padding-top:56px;padding-bottom:44px;gap:24px}.dial{width:min(76vw,330px);margin:14px 0}.core small{font-size:10.5px;letter-spacing:.12em}.core strong{font-size:21px}.core em{font-size:11px}.core i{display:none}.dial-note{display:block}.slot{inset:9%}.core{inset:27%}.core strong{font-size:20px}.core em{font-size:12px}.cl{display:none}.cs{display:inline}.ems{display:none}.emc{display:inline}}
 
 /* MARQUEE */
 .marquee{border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;padding:22px 0}
@@ -238,7 +411,7 @@ body.lock{overflow:hidden}
 .sheet table{width:100%;min-width:720px;border-collapse:collapse;font-family:var(--mono);font-size:13px;color:var(--mu-d2)}
 .sheet th{background:var(--ink-3);color:var(--mu-d);text-align:left;font-weight:500;padding:12px 16px}
 .sheet td{padding:10px 16px;border-top:1px solid rgba(255,255,255,.05)}
-@media (max-width:640px){.sheet table{min-width:0;font-size:12px}.sheet th,.sheet td{padding:10px 8px}.sheet th:first-child,.sheet td:first-child{padding-left:16px}.sheet th:nth-child(4),.sheet td:nth-child(4){padding-right:16px;text-align:right}.sheet th:nth-child(n+5),.sheet td:nth-child(n+5){display:none}}
+@media (max-width:640px){.sheet table{min-width:0;font-size:12.5px}.sheet th,.sheet td{padding:10px 8px}.sheet th:first-child,.sheet td:first-child{padding-left:16px}.sheet th:nth-child(4),.sheet td:nth-child(4){padding-right:16px;text-align:right}.sheet th:nth-child(n+5),.sheet td:nth-child(n+5){display:none}}
 .sheet-fade{position:absolute;left:0;right:0;bottom:0;height:170px;background:linear-gradient(180deg,rgba(14,16,19,0),var(--ink-2) 75%);display:flex;align-items:flex-end;justify-content:center;padding:0 20px 22px;text-align:center;font-size:15px;color:var(--mu-d)}
 .sheet-fade strong{color:var(--tx-d)}
 .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;align-content:start}
@@ -263,12 +436,6 @@ body.lock{overflow:hidden}
 .light{background:var(--paper);color:var(--tx-l)}
 .sec{padding-top:100px;padding-bottom:50px}
 .sec-head{display:flex;flex-direction:column;gap:14px;max-width:820px;margin-bottom:36px}
-.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line-l);border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:transform .35s var(--ease),box-shadow .35s}
-@media (hover:hover){.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(23,20,15,.04),0 18px 40px rgba(23,20,15,.1)}}
-.card .n{font-family:var(--serif);font-size:56px;line-height:.9}
-.card h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
-.card p{color:var(--mu-l);line-height:1.6}
 
 /* simulador */
 .sim{display:flex;flex-wrap:wrap;gap:20px;align-items:stretch}
@@ -287,10 +454,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .sim-out::before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:repeating-conic-gradient(rgba(251,113,133,.25) 0deg 1deg,transparent 1deg 7deg);-webkit-mask:radial-gradient(farthest-side,transparent 70%,#000 71%);mask:radial-gradient(farthest-side,transparent 70%,#000 71%);animation:rot 70s linear infinite}
 .sim-out>*{position:relative}
 .sim-total{font-size:clamp(42px,4.6vw,62px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.sim-rows{display:flex;flex-direction:column;gap:10px;font-size:15px}
-.sim-rows div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
-.sim-rows span:first-child{color:var(--mu-d)}
-.disc{font-size:13px;color:var(--mu-l);margin-top:18px}
+.disc{font-size:13.5px;color:var(--mu-l);margin-top:18px}
 .sim-fig{display:flex;flex-direction:column;gap:4px;border-top:1px solid rgba(255,255,255,.1);padding-top:16px}
 .sim-fig:first-child{border-top:0;padding-top:0}
 .sim-fig .sim-total{font-size:clamp(34px,4vw,50px)}
@@ -299,11 +463,11 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .send-note{font-size:14px;line-height:1.6;color:var(--mu-d)}
 .send-note b{color:var(--tx-d)}
 .app-fine{font-size:13.5px;line-height:1.6;color:var(--mu-d)}
-.app-fine a{color:var(--em-l)}
+.app-fine a{color:var(--em-l);display:inline-block;padding:8px 2px;margin:-8px 0}
 .plan-cta{display:flex;flex-direction:column;gap:10px;margin-top:auto}
 .plan-cta .btn{margin-top:0}
 .plan-alt{text-align:center;font-size:14.5px;color:var(--mu-l)}
-.plan-alt a{color:var(--em-d);font-weight:600}
+.plan-alt a{color:var(--em-d);font-weight:600;display:inline-block;padding:10px 4px;margin:-10px 0}
 .pay-note{font-size:13.5px;line-height:1.6;color:var(--mu-l);border-top:1px solid var(--line-l2);padding-top:12px}
 
 /* ramos */
@@ -326,19 +490,12 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .seg-list li{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;padding:14px 0;border-bottom:1px solid var(--line-l2)}
 .seg-list li:last-child{border-bottom:0}
 .seg-list ul{list-style:none;margin:0;padding:0}
-.seg-dash{flex:1 1 320px;min-width:0;background:var(--ink);color:var(--tx-d);border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:14px}
-.seg-dash header{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:15px}
-.seg-dash header small{font-weight:400;font-size:12px;color:var(--mu-d2)}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.kpi{background:var(--ink-3);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.kpi span{font-size:12px;color:var(--mu-d);line-height:1.3}
-.kpi strong{font-size:17px;font-weight:600;line-height:1.15;letter-spacing:-.01em;overflow-wrap:anywhere}
-.chart{background:var(--ink-3);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
-.chart small{font-size:12px;color:var(--em);letter-spacing:.08em;font-weight:500}
-.chart-bars{display:flex;align-items:flex-end;gap:6px;height:104px}
-.chart-bars span{flex:1;border-radius:6px;transition:height .6s var(--ease),background .6s}
-.chart-axis{display:flex;gap:6px;margin-top:-2px}.chart-axis span{flex:1;min-width:0;text-align:center;font-size:11px;line-height:1;color:rgba(244,242,238,.42);white-space:nowrap;letter-spacing:-.01em}.chart-axis span.hl{color:#F4F2EE;font-weight:600}
-.alert{display:flex;gap:10px;align-items:flex-start;background:rgba(251,113,133,.1);border:1px solid rgba(251,113,133,.35);border-radius:12px;padding:12px;font-size:14px;line-height:1.45;color:#FECDD3}
+.seg-all{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.seg-all article{background:var(--card);border:1px solid var(--line-l);border-radius:24px;padding:24px}
+.seg-all h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:32px;line-height:1;margin-bottom:8px}
+.seg-all .dor{color:var(--mu-l);line-height:1.55;margin-bottom:12px}
+.seg-all ul{list-style:none;margin:0;padding:0}
+.seg-all li{padding:10px 0;border-top:1px solid var(--line-l2);line-height:1.45}
 .fade-swap{transition:opacity .25s}
 .fade-swap.out{opacity:0}
 
@@ -352,50 +509,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .sstep p{color:var(--mu-l);line-height:1.6;margin-top:6px;font-size:16px}
 .sstep small{display:inline-flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .sstep small span{font-size:13px;font-weight:500;background:var(--paper);border:1px solid var(--line-l);border-radius:999px;padding:4px 11px;color:#3F3A33}
-.send-demo{flex:1 1 340px;min-width:0;position:relative;overflow:hidden;background:var(--ink);color:var(--tx-d);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:20px;justify-content:space-between;min-height:440px}
-.send-demo::before{content:"";position:absolute;left:50%;top:44%;width:420px;height:420px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(52,211,153,.16),transparent 65%)}
-.send-demo>*{position:relative}
-.chat{flex:1;display:flex;flex-direction:column;gap:12px;justify-content:center;padding:6px 0}
-.bub{max-width:86%;border-radius:18px;padding:12px 14px;font-size:14px;line-height:1.45}
-.bub.in{align-self:flex-start;background:var(--ink-3);border:1px solid rgba(255,255,255,.07);border-bottom-left-radius:6px;color:#D4D4D8}
-.bub.out{align-self:flex-end;background:#0F3B2C;border:1px solid rgba(52,211,153,.25);border-bottom-right-radius:6px}
-.file{display:flex;gap:12px;align-items:center}
-.file i{width:42px;height:50px;border-radius:8px;background:#10B981;position:relative;flex:none;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font-style:normal;font-size:10px;font-weight:700;color:#052E16}
-.file i::before{content:"";position:absolute;right:0;top:0;width:14px;height:14px;background:#0F3B2C;border-bottom-left-radius:6px}
-.file b{display:block;font-weight:600;font-size:14px}
-.file em{font-style:normal;font-size:12px;color:#A7F3D0}
-.ticks{display:flex;justify-content:flex-end;gap:6px;align-items:center;font-size:11px;color:#A1A1AA;margin-top:6px}
-.prog{height:4px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px}
-.prog i{display:block;height:100%;width:100%;background:var(--em);transform-origin:left}
-.typing{display:inline-flex;gap:4px}
-.typing i{width:6px;height:6px;border-radius:50%;background:#A1A1AA;animation:typ 1.2s infinite}
-.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-@keyframes typ{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
-/* sequência que se repete a cada 8s */
-.sq1,.sq2,.sq3,.sq4{opacity:0;animation:8s var(--ease) infinite both}
-.sq1{animation-name:s1}.sq2{animation-name:s2}.sq3{animation-name:s3}.sq4{animation-name:s4}
-@keyframes s1{0%,4%{opacity:0;transform:translateY(10px)}9%,92%{opacity:1;transform:none}100%{opacity:0}}
-@keyframes s2{0%,18%{opacity:0;transform:translateY(14px) scale(.96)}25%,92%{opacity:1;transform:none}100%{opacity:0}}
-@keyframes s3{0%,46%{opacity:0;transform:translateY(10px)}52%,64%{opacity:1;transform:none}68%,100%{opacity:0}}
-@keyframes s4{0%,64%{opacity:0;transform:translateY(10px)}70%,92%{opacity:1;transform:none}100%{opacity:0}}
-.prog i{animation:pg 8s linear infinite}
-@keyframes pg{0%,25%{transform:scaleX(0)}42%,100%{transform:scaleX(1)}}
-.tk2{animation:tk 8s infinite}
-@keyframes tk{0%,44%{color:#A1A1AA}46%,100%{color:#34D399}}
-@media (prefers-reduced-motion:reduce){.sq1,.sq2,.sq4{opacity:1!important}.sq3{display:none}}
 
-/* linha do tempo */
-.timeline{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:t}
-.timeline li{position:relative;background:var(--card);border:1px solid var(--line-l);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
-.timeline li.now{background:#ECFDF5;border-color:#A7F3D0}
-.timeline em{font-style:normal;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--em-d)}
-.timeline b{font-weight:600;font-size:16px;line-height:1.3}
-.timeline li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:8px;border-top:2px solid #C9C0B0;border-right:2px solid #C9C0B0;transform:translateY(-50%) rotate(45deg);z-index:1}
-@media (max-width:760px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline li::after{display:none}}
-/* chamadas */
-.link-cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-weight:600;color:var(--tx-l);text-decoration:none;border-bottom:2px solid var(--am);padding-bottom:3px}
-.link-cta span{transition:transform .3s var(--ease)}.link-cta:hover span{transform:translateX(4px)}
-.swipe-hint{display:none;font-size:13px;color:var(--mu-l);margin-top:10px}
 .seg-cta{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;margin-top:22px;background:var(--card);border:1px solid var(--line-l);border-radius:22px;padding:20px 24px}
 .seg-cta p{flex:999 1 320px;color:var(--mu-l);font-size:16px;line-height:1.5}.seg-cta p b{color:var(--tx-l)}
 /* dúvidas */
@@ -403,17 +517,9 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
 @media (max-width:760px){.faq-grid{grid-template-columns:1fr}}
 @media (max-width:640px){
-  .cards4{display:flex;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:4px 20px 8px;scrollbar-width:none}
-  .cards4::-webkit-scrollbar{display:none}
-  .js .cards4 [data-reveal]{opacity:1;transform:none;filter:none;transition:none}
-  .cards4 .card{flex:0 0 80%;scroll-snap-align:start}
-  .swipe-hint{display:block}
   .seg-photo{min-height:340px}
   .seg-list{padding:22px}
   .sstep small{display:none}
-  .timeline li{padding:12px 14px}.timeline b{font-size:15px}
-  .seg-dash .chart-bars{height:80px}
-  .send-demo{min-height:0;padding:22px}.chat{padding:0}
   .sstep{padding:20px}.sstep .n{font-size:40px;width:28px}.sstep p{font-size:15px}
   .seg-cta{padding:18px}.seg-cta .btn,.sim-out .btn{width:100%}
   .tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tab{font-size:14px;min-height:46px;padding:0 6px}
@@ -437,7 +543,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .plan-hl .plan{flex:1;background:var(--ink);color:var(--tx-d);border:0}
 .plan-hl .sub,.plan-hl .price-note{color:var(--mu-d)}
 .plan-hl ul{border-color:rgba(255,255,255,.1)}
-.rec{background:var(--am);color:var(--tx-l);font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;align-self:flex-start}
+.rec{background:var(--am);color:var(--tx-l);font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap;align-self:flex-start}
 
 /* depoimentos */
 .dep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
@@ -464,29 +570,22 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .price small{font-size:18px;font-weight:500;letter-spacing:0;color:var(--mu-l);margin-left:4px}
 .plan-hl .price small{color:var(--mu-d)}
 .seg-ctl{display:flex;gap:4px;background:var(--paper);border:1px solid var(--line-l);border-radius:999px;padding:4px}
-.seg-ctl button{flex:1;min-height:42px;border:0;border-radius:999px;background:transparent;font-size:14px;font-weight:600;color:var(--mu-l);cursor:pointer;padding:0 8px;transition:background .25s,color .25s}
+.seg-ctl button{flex:1;min-height:46px;border:0;border-radius:999px;background:transparent;font-size:14px;font-weight:600;color:var(--mu-l);cursor:pointer;padding:0 8px;transition:background .25s,color .25s}
 .seg-ctl button[aria-pressed=true]{background:var(--tx-l);color:var(--tx-d)}
 .seg-ctl.dark{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1)}
 .seg-ctl.dark button{color:var(--mu-d)}.seg-ctl.dark button[aria-pressed=true]{background:var(--tx-d);color:var(--ink)}
 .pk-extra{font-size:14px;line-height:1.5;color:var(--mu-d);border-top:1px solid rgba(255,255,255,.1);padding-top:14px}.pk-extra b{color:var(--tx-d);font-weight:600}
-/* como funciona + faq */
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px;padding-bottom:110px}
+/* faq */
 .box{background:var(--card);border:1px solid var(--line-l);border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:14px}
 .box h2{font-weight:500;font-size:30px;letter-spacing:-.02em;margin-bottom:6px}
-.step{display:flex;gap:14px;align-items:center;border:1px solid var(--line-l2);background:#FAF8F4;border-radius:20px;padding:16px}
-.step.first{border-color:#A7F3D0;background:#ECFDF5}
-.step .num{width:42px;height:42px;border-radius:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
-.step div{flex:1}
-.step b{display:block;font-weight:600}
-.step small{display:block;color:#57534E;font-size:14px;margin-top:2px}
-.step em{font-style:normal;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
 details{border-bottom:1px solid var(--line-l2);padding:4px 0}
 details:last-child{border-bottom:0}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600;font-size:17px;padding:12px 0;min-height:44px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600;font-size:17px;padding:14px 0;min-height:48px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:24px;font-weight:300;transition:transform .3s}
+summary::after{content:"+";font-size:24px;font-weight:400;transition:transform .3s}
 details[open] summary::after{transform:rotate(45deg)}
 details p{color:#57534E;font-size:15px;line-height:1.6;padding:0 0 14px}
+details p a{display:inline-block;padding:8px 2px;margin:-8px 0}
 
 /* CTA */
 .cta{position:relative;overflow:hidden;padding:120px 20px 130px;text-align:center}
@@ -509,16 +608,15 @@ footer{border-top:1px solid var(--line-d)}
 .foot-people strong{color:var(--tx-d);font-weight:500;font-size:15px}
 .foot-bottom{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-top:20px;border-top:1px solid var(--line-d);font-size:13px}
 @media (max-width:640px){.foot{grid-template-columns:1fr;gap:28px;padding-top:40px}.foot-people{grid-template-columns:1fr 1fr;gap:12px 16px}.foot-bottom{flex-direction:column}}
-.dash-sep{display:inline-block;width:1px;height:.9em;background:currentColor;opacity:.3;margin:0 10px;vertical-align:-1px}
 
 /* botão flutuante */
-.float{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;padding:2px;text-decoration:none;background:conic-gradient(from var(--ang),rgba(255,255,255,.12) 0deg,rgba(255,255,255,.12) 220deg,var(--am) 290deg,var(--em) 330deg,rgba(255,255,255,.12) 360deg);animation:spinAng 3.4s linear infinite;box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 0 0 rgba(52,211,153,0);transition:transform .35s var(--ease),opacity .35s,box-shadow .35s}
+.float{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;padding:2px;text-decoration:none;background:conic-gradient(from var(--ang),rgba(255,255,255,.12) 0deg,rgba(255,255,255,.12) 220deg,var(--am) 290deg,var(--em) 330deg,rgba(255,255,255,.12) 360deg);animation:spinAng 3.4s linear infinite;box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 0 0 rgba(52,211,153,0);transition:transform .35s var(--ease),opacity .35s,box-shadow .35s,visibility .35s}
 @media (hover:hover){.float:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 34px rgba(52,211,153,.35)}}
 .float span{position:relative;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 50% 30%,#1A1E24,#0B0C0F 72%);display:flex;align-items:center;justify-content:center}
 .float span::before{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid rgba(52,211,153,.55);animation:ring 2.6s ease-out infinite}
 @keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.55);opacity:0}}
 .float svg{position:relative;width:28px;height:28px}
-.float.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+.float.hide{opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -536,44 +634,46 @@ footer{border-top:1px solid var(--line-d)}
 .app-list li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
 .app-list svg{flex:none;margin-top:3px}
 .app-form{display:flex;flex-wrap:wrap;gap:10px;background:rgba(255,255,255,.05);border:1px solid var(--line-d);border-radius:999px;padding:6px}
-.app-form input{flex:1 1 220px;min-width:0;background:transparent;border:0;color:var(--tx-d);font:inherit;font-size:16px;padding:12px 18px;outline:none}
-.app-form input::placeholder{color:var(--mu-d2)}
+.app-form input{flex:1 1 220px;min-width:0;background:transparent;border:0;color:var(--tx-d);font:inherit;font-size:16px;padding:12px 18px;border-radius:999px}
+.app-form:focus-within{border-color:var(--am)}
+.app-form input:focus-visible{outline:3px solid var(--am);outline-offset:2px;box-shadow:none}
+.app-form input::placeholder{color:var(--mu-d)}
 .app-form .btn{min-height:50px}
 @media (max-width:520px){.app-form{border-radius:24px}.app-form .btn{width:100%}}
 .app-note{font-size:13.5px;color:var(--mu-d);display:flex;flex-wrap:wrap;gap:6px 18px}
 .app-note span::before{content:"✓ ";color:var(--em)}
-.app-note a{color:var(--em-l)}
+.app-note a{color:var(--em-l);display:inline-flex;align-items:center;min-height:44px;padding:6px 2px}
 .app-mock{flex:1 1 300px;max-width:400px;margin:0 auto;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line-d);border-radius:30px;padding:18px;background:linear-gradient(180deg,#0E1013,#0A0B0D);box-shadow:0 40px 90px rgba(0,0,0,.45)}
 .app-mock .bar{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--mu-d)}
 .app-mock .bar b{color:var(--tx-d);font-size:17px;letter-spacing:-.02em}.app-mock .bar b i{color:var(--em);font-style:normal}
-.app-mock .bar span{font-family:var(--mono);font-size:11px;border:1px solid rgba(251,191,36,.45);color:var(--am);border-radius:999px;padding:4px 10px}
+.app-mock .bar span{font-family:var(--mono);font-size:12px;border:1px solid rgba(251,191,36,.45);color:var(--am);border-radius:999px;padding:4px 10px}
 .mk{border:1px solid var(--line-d);border-radius:18px;padding:14px 16px;background:rgba(255,255,255,.02)}
-.mk small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu-d)}
+.mk small{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu-d)}
 .mk strong{display:block;font-size:26px;font-weight:600;letter-spacing:-.03em;margin-top:4px}
 .mk.risk{border-color:rgba(251,191,36,.45);background:radial-gradient(120% 140% at 100% 0%,rgba(251,191,36,.14),transparent 60%)}
 .mk.risk small{color:var(--am)}
 .mk .row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line-d);font-size:14px}
 .mk .row:first-of-type{border-top:0}
-.mk .row em{font-style:normal;font-family:var(--mono);font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.mk .row em{font-style:normal;font-family:var(--mono);font-size:12.5px;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .mk .ro{color:var(--ro);background:rgba(251,113,133,.12)}.mk .am{color:var(--am);background:rgba(251,191,36,.12)}
 .mk.sim p{margin:6px 0 0;font-size:14px;line-height:1.45;color:#D4D4D8}.mk.sim p b{color:var(--am)}
 
-/* enxuto */
-.seg-dash{display:none!important}
+/* chamadas finais */
 .send-cta{flex:1 1 300px;display:flex;flex-direction:column;justify-content:center;gap:14px;background:var(--ink);color:var(--tx-d);border-radius:28px;padding:28px}
-.send-cta p{color:var(--mu-d);font-size:15px}.send-cta a:not(.btn){color:var(--em-l)}
-.grp-k{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--em-d)}
-.float.oculto{opacity:0;pointer-events:none;transform:translateY(12px)}
-.foot-links{list-style:none;margin:0;padding:18px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px}
-.foot-links a{color:var(--mu-d);text-decoration:none}.foot-links a:hover{color:var(--tx-d)}
+.send-cta p{color:var(--mu-d);font-size:15px}.send-cta a:not(.btn){color:var(--em-l);display:inline-block;padding:8px 2px;margin:-8px 0}
+.float.oculto{opacity:0;pointer-events:none;transform:translateY(12px);visibility:hidden}
+.foot-links{list-style:none;margin:0;padding:10px 0 0;display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14.5px}
+.foot-links a{color:var(--mu-d);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}.foot-links a:hover{color:var(--tx-d)}
 @media (max-width:640px){
   #app .app-mock{display:none}
   .app-list{font-size:14.5px}
 }
 </style>
+<noscript><style>.tabs,.seg,#switch{display:none!important}.board{position:relative;opacity:1;transform:none;pointer-events:auto;margin-top:18px}.luz .t-off{display:none}.luz .t-on{display:inline}</style></noscript>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <div class="nav-wrap" id="navWrap">
   <nav class="nav" aria-label="Principal">
@@ -591,7 +691,7 @@ footer{border-top:1px solid var(--line-d)}
   </nav>
 </div>
 
-<div class="sheet-m" id="menuM" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+<div class="sheet-m" id="menuM" role="dialog" aria-modal="true" aria-label="Menu" hidden inert>
   <div class="sheet-top"><a class="brand" href="#topo" data-close aria-label="giro, início">
       <svg width="36" height="36" aria-hidden="true" viewBox="60 38 392 392"><defs><linearGradient id="gaNavM" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#047857"/><stop offset=".55" stop-color="#10B981"/><stop offset="1" stop-color="#6EE7B7"/></linearGradient></defs><path d="M352.4 141.1 A150 150 0 1 1 282.0 108.3" fill="none" stroke="url(#gaNavM)" stroke-width="36" stroke-linecap="round"/><rect class="" x="180.4" y="278.0" width="38" height="78" rx="16" fill="#F4F2EE"/><rect class="" x="240.4" y="224.0" width="38" height="132" rx="16" fill="#F4F2EE"/><rect x="300.4" y="120" width="38" height="236" rx="16" fill="#FBBF24"/><path d="M319.4 58 L363.4 124 L275.4 124 Z" fill="#FBBF24" stroke="#FBBF24" stroke-width="10" stroke-linejoin="round"/></svg>
       <span>giro<b>.</b></span>
@@ -608,13 +708,13 @@ footer{border-top:1px solid var(--line-d)}
     <li><a href="#duvidas" data-close style="transition-delay:.24s"><span class="n">07</span><span><b>Dúvidas</b><small>Sistema, dados, treinamento</small></span></a></li>
   </ul>
   <div class="sheet-cta">
-    <a class="btn btn-amber js-wa" data-close data-msg="Olá! Quero o diagnóstico grátis da minha planilha." href="#enviar">Quero meu diagnóstico grátis</a>
+    <a class="btn btn-amber js-wa" data-close data-msg="Olá! Quero o diagnóstico grátis da minha planilha." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Quero%20o%20diagn%C3%B3stico%20gr%C3%A1tis%20da%20minha%20planilha." target="_blank" rel="noopener">Quero meu diagnóstico grátis</a>
     <a class="btn btn-ghost" data-close href="#app">Testar o app grátis por 7 dias</a>
     <span style="text-align:center;font-size:13px;color:var(--mu-d)">Marcos Lima e Fernando Henrique · Taboão da Serra e Sorocaba, SP</span>
   </div>
 </div>
 
-<main>
+<main id="conteudo">
 <!-- ================= HERO ================= -->
 <header class="hero" id="topo">
   <div class="hero-bg" aria-hidden="true"><div class="hero-grid"></div><div class="hero-fog"></div></div>
@@ -680,7 +780,7 @@ footer{border-top:1px solid var(--line-d)}
     </div>
 
     <div class="stage" data-reveal="2">
-      <div class="sheet">
+      <div class="sheet" id="sheetAntes">
         <div class="sheet-scroll">
           <table>
             <thead><tr><th>data</th><th>produto</th><th>qtd</th><th>valor</th><th>vend.</th><th>pgto</th></tr></thead>
@@ -699,7 +799,7 @@ footer{border-top:1px solid var(--line-d)}
         <div class="sheet-fade"><span>… e mais 1.648 linhas. Qual produto está parado? <strong>Ninguém sabe.</strong></span></div>
       </div>
 
-      <div class="board" aria-live="polite">
+      <div class="board" id="boardDepois" aria-hidden="true">
         <div class="bcard dark">
           <span class="lb">Faturamento · 30 dias</span>
           <span class="big" style="font-size:40px">R$ 61.480</span>
@@ -713,10 +813,10 @@ footer{border-top:1px solid var(--line-d)}
           <span style="font-size:15px;color:#BE123C;font-weight:500">R$ 9.870 parados na prateleira</span>
         </div>
         <div class="bcard">
-          <span class="ico" style="background:#FEF3C7"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#B45309" stroke-width="2" fill="none"/><path d="M12 7v5l3 2" stroke="#B45309" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+          <span class="ico" style="background:#FEF3C7"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#92400E" stroke-width="2" fill="none"/><path d="M12 7v5l3 2" stroke="#92400E" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
           <span class="lb">Vai faltar</span>
           <span class="big">3 dias</span>
-          <span style="font-size:15px;color:#B45309;font-weight:500">Calça jeans 40 no ritmo atual</span>
+          <span style="font-size:15px;color:#92400E;font-weight:500">Calça jeans 40 no ritmo atual</span>
         </div>
         <div class="bcard">
           <span class="lb">Quem mais vendeu</span>
@@ -736,8 +836,6 @@ footer{border-top:1px solid var(--line-d)}
 </section>
 
 <div class="light">
-  <!-- ================= PERDAS ================= -->
-  
 
   <!-- ================= SIMULADOR ================= -->
   <section class="sec wrap" id="simulador">
@@ -748,17 +846,18 @@ footer{border-top:1px solid var(--line-d)}
     </div>
     <div class="sim" data-reveal>
       <form class="sim-in" onsubmit="return false">
-        <div class="field"><div class="field-top"><label for="est">Valor do seu estoque</label><output for="est" id="o-est"></output></div><input id="est" type="range" min="5000" max="1000000" step="5000" value="60000"></div>
-        <div class="field"><div class="field-top"><label for="par">Quanto dele está parado há mais de 60 dias</label><output for="par" id="o-par"></output></div><input id="par" type="range" min="0" max="50" step="1" value="15"></div>
-        <div class="field"><div class="field-top"><label for="fal">Vendas perdidas por semana por falta de produto</label><output for="fal" id="o-fal"></output></div><input id="fal" type="range" min="0" max="60" step="1" value="3"></div>
-        <div class="field"><div class="field-top"><label for="tic">Ticket médio de uma venda</label><output for="tic" id="o-tic"></output></div><input id="tic" type="range" min="10" max="1000" step="5" value="70"></div>
+        <div class="field"><div class="field-top"><label for="est">Valor do seu estoque</label><output for="est" id="o-est">R$ 60.000</output></div><input id="est" type="range" min="5000" max="1000000" step="5000" value="60000"></div>
+        <div class="field"><div class="field-top"><label for="par">Quanto dele está parado há mais de 60 dias</label><output for="par" id="o-par">15%</output></div><input id="par" type="range" min="0" max="50" step="1" value="15"></div>
+        <div class="field"><div class="field-top"><label for="fal">Vendas perdidas por semana por falta de produto</label><output for="fal" id="o-fal">3 vendas</output></div><input id="fal" type="range" min="0" max="60" step="1" value="3"></div>
+        <div class="field"><div class="field-top"><label for="tic">Ticket médio (valor médio de cada venda)</label><output for="tic" id="o-tic">R$ 70</output></div><input id="tic" type="range" min="10" max="1000" step="5" value="70"></div>
       </form>
       <div class="sim-out" aria-live="polite">
-        <div class="sim-fig"><span class="kicker" style="color:var(--ro);font-size:13px">Capital preso hoje no estoque parado</span><div class="sim-total" id="o-parado" style="margin-top:8px">R$ 0</div><small>É dinheiro seu, já gasto, esperando na prateleira. Não é uma perda nova: é capital que pode voltar a girar.</small></div>
-        <div class="sim-fig"><span class="kicker" style="color:var(--am);font-size:13px">Vendas perdidas em 12 meses por falta de produto</span><div class="sim-total" id="o-perdido" style="margin-top:8px">R$ 0</div><small>É faturamento que deixou de entrar ao longo do ano, no ritmo que você informou.</small></div>
+        <div class="sim-fig"><span class="kicker" style="color:var(--ro);font-size:13px">Capital preso hoje no estoque parado</span><div class="sim-total" id="o-parado" style="margin-top:8px">R$ 9.000</div><small>É dinheiro seu, já gasto, esperando na prateleira. Não é uma perda nova: é capital que pode voltar a girar.</small></div>
+        <div class="sim-fig"><span class="kicker" style="color:var(--am);font-size:13px">Vendas perdidas em 12 meses por falta de produto</span><div class="sim-total" id="o-perdido" style="margin-top:8px">R$ 10.920</div><small>É faturamento que deixou de entrar ao longo do ano, no ritmo que você informou.</small></div>
         <a class="btn btn-amber" href="#enviar">Quero o diagnóstico com os meus números</a>
       </div>
     </div>
+    <noscript><p class="disc">Sem JavaScript, o simulador mostra um exemplo fixo (estoque de R$ 60.000, 15% parado, 3 vendas perdidas por semana de R$ 70). Ative o JavaScript para ajustar com os seus números — ou peça o diagnóstico grátis.</p></noscript>
     <p class="disc">Simulação feita apenas com os números que você informou. Os dois valores são coisas diferentes — capital preso hoje e vendas perdidas ao longo do ano — por isso não somamos os dois num número só. Não é estimativa de mercado nem garantia de resultado.</p>
   </section>
 
@@ -771,21 +870,26 @@ footer{border-top:1px solid var(--line-d)}
     <div class="tabs" role="tablist" aria-label="Ramos" id="tabs" data-reveal></div>
     <div class="seg" role="tabpanel" id="segPanel" data-reveal="2">
       <div class="seg-photo" id="segPhoto">
-        <span class="seg-tag"><i id="segIcoBg"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path id="segIco" d="" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>O que acontece hoje</span>
-        <div class="fade-swap" id="segTxt"><div class="seg-name" id="segName"></div><p class="seg-dor" id="segDor"></p><p class="seg-note">Frase de exemplo, para ilustrar a dor do ramo — não é depoimento de cliente.</p></div>
+        <span class="seg-tag"><i id="segIcoBg" style="background:#FCE7F3"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path id="segIco" d="M12 6a2 2 0 1 1 2 2c-1 .5-2 1-2 2v1M12 11L3 17.5h18z" fill="none" stroke="#9D174D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>O que acontece hoje</span>
+        <div class="fade-swap" id="segTxt"><h3 class="seg-name" id="segName">Moda</h3><p class="seg-dor" id="segDor">“A coleção passada ocupa a vitrine e o caixa, e eu só percebo na liquidação.”</p><p class="seg-note">Frase de exemplo, para ilustrar a dor do ramo — não é depoimento de cliente.</p></div>
       </div>
       <div class="seg-list">
         <span class="kicker">O que o Giro mostra</span>
-        <ul class="fade-swap" id="segItens"></ul>
-      </div>
-      <div class="seg-dash">
-        <header><span>giro<span style="color:#34D399">.</span><i class="dash-sep" aria-hidden="true"></i><span id="segDashName"></span></span><small>exemplo ilustrativo</small></header>
-        <div class="kpis fade-swap" id="segKpis"></div>
-        <div class="chart"><small id="segChart"></small><div class="chart-bars" id="segBars" aria-hidden="true"></div><div class="chart-axis" id="segAxis" aria-hidden="true"></div></div>
-        <div class="alert"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;margin-top:1px"><path d="M12 3 2 21h20L12 3z" stroke="#FB7185" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M12 10v5M12 18v.5" stroke="#FB7185" stroke-width="1.8" stroke-linecap="round"/></svg><span class="fade-swap" id="segAlert"></span></div>
+        <ul class="fade-swap" id="segItens"><li>Peças dormindo há mais de 30 dias — por tamanho e cor, se a planilha traz esses dados</li><li>Quais vendedores vendem mais e com que valor médio por venda (o ticket médio), com a coluna de vendedor</li><li>O dia em que a loja realmente vende — e o horário, se a planilha traz a hora da venda</li></ul>
       </div>
     </div>
-    <div class="seg-cta" data-reveal><p>Viu a sua loja aqui? O diagnóstico grátis mostra isso com os <b>seus</b> números.</p><a class="btn btn-amber" id="segCta" target="_blank" rel="noopener" href="#enviar"><span>Quero o diagnóstico para <span id="segCtaName">moda</span></span></a></div>
+    <noscript>
+    <div class="seg-all">
+      <article><h3>Moda</h3><p class="dor">“A coleção passada ocupa a vitrine e o caixa, e eu só percebo na liquidação.”</p><ul><li>Peças dormindo há mais de 30 dias — por tamanho e cor, se a planilha traz esses dados</li><li>Quais vendedores vendem mais e com que valor médio por venda (o ticket médio), com a coluna de vendedor</li><li>O dia em que a loja realmente vende — e o horário, se a planilha traz a hora da venda</li></ul></article>
+      <article><h3>Mercadinho</h3><p class="dor">“O que mais gira acaba no fim de semana e o cliente compra no vizinho.”</p><ul><li>Itens com risco de faltar antes da próxima entrega (precisa do estoque atual)</li><li>Margem por categoria, não só faturamento (precisa dos custos)</li><li>Produtos perto do vencimento que precisam de oferta já (precisa da validade)</li></ul></article>
+      <article><h3>Farmácia</h3><p class="dor">“Faltou o item que o cliente compra todo mês e ele mudou de farmácia.”</p><ul><li>Clientes que compravam todo mês e não voltaram (precisa de nome e telefone do cliente)</li><li>Itens de maior saída com risco de faltar (precisa do estoque atual)</li><li>Vendas por balconista, se a planilha traz quem atendeu</li></ul></article>
+      <article><h3>Pet shop</h3><p class="dor">“A ração de 15 kg acaba no sábado e o tutor não espera até segunda.”</p><ul><li>Quando cada cliente deve voltar para recomprar (precisa de nome e telefone do cliente)</li><li>Ração e itens de giro com risco de faltar (precisa do estoque atual)</li><li>Produtos que saem juntos, para montar combos</li></ul></article>
+      <article><h3>Lanchonete</h3><p class="dor">“Compro ingrediente no achismo e jogo comida fora toda semana.”</p><ul><li>Pratos que mais vendem e os que só dão trabalho</li><li>Movimento por hora, se a planilha traz a hora do pedido</li><li>Margem por prato, quando a planilha traz o custo dos ingredientes</li></ul></article>
+      <article><h3>Construção</h3><p class="dor">“Tenho capital preso em item pesado que não sai, enquanto falta o básico.”</p><ul><li>Curva ABC, em linguagem simples: separar os poucos itens que trazem a maior parte da receita dos que quase não vendem</li><li>Itens dormindo que ocupam espaço e dinheiro</li><li>Clientes que pararam de comprar (precisa de nome e telefone do cliente)</li></ul></article>
+    </div>
+    <p class="disc">Frases de exemplo, para ilustrar a dor de cada ramo — não são depoimentos de clientes.</p>
+    </noscript>
+    <div class="seg-cta" data-reveal><p>Viu a sua loja aqui? O diagnóstico grátis mostra isso com os <b>seus</b> números.</p><a class="btn btn-amber" id="segCta" target="_blank" rel="noopener" href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Quero%20o%20diagn%C3%B3stico%20gr%C3%A1tis%20da%20minha%20planilha."><span>Quero o diagnóstico para <span id="segCtaName">moda</span></span></a></div>
   </section>
 
   <!-- ================= ENVIAR PLANILHA ================= -->
@@ -801,7 +905,7 @@ footer{border-top:1px solid var(--line-d)}
         <article class="sstep" data-reveal="2"><span class="n">2</span><div><h3>Tem sistema? Exporte o relatório</h3><p>No sistema da loja, procure a opção <b style="color:var(--tx-l);font-weight:600">Relatório de vendas</b> ou <b style="color:var(--tx-l);font-weight:600">Exportar</b> e salve em Excel. No Google Planilhas: Arquivo › Fazer download › Microsoft Excel.</p></div></article>
         <article class="sstep" data-reveal="3"><span class="n">3</span><div><h3>Mande no WhatsApp</h3><p>Toque em <b style="color:var(--tx-l);font-weight:600">Mandar minha planilha</b> e envie o arquivo na conversa. Antes, <b style="color:var(--tx-l);font-weight:600">retire o que não precisa ir</b>: senhas, dados bancários, CPF e telefones que não sejam necessários para a leitura. Em até 48 horas úteis você recebe os 3 achados no WhatsApp, sem compromisso. Se a planilha vier incompleta, a gente avisa o que faltou em vez de inventar número.</p></div></article>
       </div>
-      <div class="send-cta" data-reveal="2"><a class="btn btn-amber js-wa" data-msg="Olá! Quero mandar minha planilha para o diagnóstico grátis." href="#contato">Mandar minha planilha</a>
+      <div class="send-cta" data-reveal="2"><a class="btn btn-amber js-wa" data-msg="Olá! Quero mandar minha planilha para o diagnóstico grátis." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Quero%20mandar%20minha%20planilha%20para%20o%20diagn%C3%B3stico%20gr%C3%A1tis." target="_blank" rel="noopener">Mandar minha planilha</a>
       <p class="send-note"><b>Sua planilha fica só entre a gente.</b> Ela é usada apenas para o diagnóstico, acessada só pelos sócios do Giro, e apagada em até 30 dias depois do envio do resultado — ou antes, se você pedir. Não vendemos nem compartilhamos seus dados. Detalhes em <a href="privacidade.html">privacidade e termos</a>.</p>
       <p>Prefere fazer sozinho? <a href="#app">Teste o app grátis por 7 dias →</a></p></div>
     </div>
@@ -828,7 +932,7 @@ footer{border-top:1px solid var(--line-d)}
           <input id="appEmail" name="email" type="email" inputmode="email" placeholder="seu e-mail" required>
           <button class="btn btn-amber" type="submit">Começar 7 dias grátis</button>
         </form>
-        <p class="app-fine">Ao começar, você concorda com os <a href="privacidade.html">termos de uso e a política de privacidade</a>. O código de acesso chega no seu e-mail em instantes — se não aparecer, confira <b>spam e promoções</b>. No <b>8º dia</b> o acesso pausa, nada é cobrado e suas planilhas continuam guardadas: para voltar, é só assinar dentro do app.</p>
+        <p class="app-fine">Ao começar, você concorda com os <a href="privacidade.html">termos de uso e a política de privacidade</a>. O código de acesso chega no seu e-mail em minutos — se não aparecer, confira <b>spam e promoções</b>. No <b>8º dia</b> o acesso pausa, nada é cobrado e suas planilhas continuam guardadas: para voltar, é só assinar dentro do app.</p>
         <div class="app-note"><span>Código de acesso no e-mail</span><span>Funciona no celular</span><span>Sem renovação automática</span>
           <a href="app/">Já tenho conta →</a></div>
       </div>
@@ -861,7 +965,7 @@ footer{border-top:1px solid var(--line-d)}
       <div class="dep-slot"><span class="dep-n">4</span><b>Vaga aberta</b><small>30% a menos no painel sob medida</small></div>
       <div class="dep-slot"><span class="dep-n">5</span><b>Vaga aberta</b><small>30% a menos no painel sob medida</small></div>
     </div>
-    <div class="seg-cta" id="depCta" data-reveal><p id="depTxt"><b>Restam 5 vagas.</b> A vaga se confirma quando o painel é fechado, e o depoimento é opcional. Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.</p><a class="btn btn-amber js-wa" data-msg="Olá! Quero uma das 5 vagas de lançamento do Giro." href="#contato">Quero uma das vagas</a></div>
+    <div class="seg-cta" id="depCta" data-reveal><p id="depTxt"><b>Restam 5 vagas.</b> A vaga se confirma quando o painel é fechado, e o depoimento é opcional. Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.</p><a class="btn btn-amber js-wa" data-msg="Olá! Quero uma das 5 vagas de lançamento do Giro." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Quero%20uma%20das%205%20vagas%20de%20lan%C3%A7amento%20do%20Giro." target="_blank" rel="noopener">Quero uma das vagas</a></div>
   </section>
 
   <!-- ================= PLANOS ================= -->
@@ -873,14 +977,14 @@ footer{border-top:1px solid var(--line-d)}
     </div>
 
     <ol class="path" data-reveal>
-      <li><span>1</span><div><b>Teste sem pagar — ou assine direto</b><small>Diagnóstico grátis em 48 horas úteis, 7 dias de app, ou assinatura imediata</small></div></li>
+      <li><span>1</span><div><b>Teste sem pagar — ou assine direto</b><small>Diagnóstico grátis em 48 horas úteis, 7 dias de app, ou assinar direto</small></div></li>
       <li><span>2</span><div><b>Escolha o caminho</b><small>Você mesmo no app, ou a gente monta tudo</small></div></li>
       <li><span>3</span><div><b>Sua loja gira</b><small>Menos estoque parado, menos venda perdida</small></div></li>
     </ol>
 
     <div class="pick">
       <article class="plan" data-reveal>
-        <div><span class="grp-k">Faça você mesmo</span><h3 style="margin-top:6px">Giro App</h3><p class="sub">Você sobe a planilha e vê os números na hora.</p></div>
+        <div><span class="grp-k">Faça você mesmo</span><h3 style="margin-top:6px">Giro App</h3><p class="sub">Você sobe a planilha e vê os números em minutos.</p></div>
         <div class="seg-ctl" role="group" aria-label="Período do Giro App" data-ctl="app">
           <button type="button" data-v="m" aria-pressed="false">Mensal</button><button type="button" data-v="s" aria-pressed="false">Semestral</button><button type="button" data-v="a" aria-pressed="true">Anual</button>
         </div>
@@ -912,11 +1016,12 @@ footer{border-top:1px solid var(--line-d)}
             <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="sobTrein">Treinamento presencial de 1 hora na sua loja (Taboão da Serra e Sorocaba), com vídeo e guia em PDF</span></li>
           </ul>
           <p class="pk-extra" id="sobEscopo">Vale para 1 loja (um endereço). Prazo de 7 a 15 dias úteis, contados da entrega da planilha completa. Fora de Taboão da Serra e Sorocaba, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar, sem surpresa.</p>
-          <a class="btn btn-amber js-wa" id="sobCta" data-msg="Olá! Tenho interesse no painel sob medida para a minha loja." href="#contato">Quero o painel sob medida</a>
+          <a class="btn btn-amber js-wa" id="sobCta" data-msg="Olá! Tenho interesse no painel sob medida para a minha loja." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20painel%20sob%20medida%20para%20a%20minha%20loja." target="_blank" rel="noopener">Quero o painel sob medida</a>
           <p class="pk-extra">Depois, se quiser: <b>acompanhamento mensal por R$ 197/mês</b> — atualizações, ajustes pequenos e <b>um indicador novo por mês</b>, a partir dos dados que você já envia. Não inclui loja nova nem troca de sistema. Sem renovação automática: cancelar é não renovar o mês seguinte.</p>
         </article>
       </div>
     </div>
+    <noscript><p class="disc">Sem JavaScript, os valores acima são os do plano anual do app e do painel para 1 loja. Os demais: app mensal R$ 49,90 e semestral R$ 249; painel sob medida para até 3 lojas R$ 3.990.</p></noscript>
     <p class="disc">Preços em reais. O desconto de lançamento de 30% vale para os 5 primeiros lojistas que fecharem o painel sob medida, na ordem de fechamento; depoimento é opcional e nunca condição para o desconto. Pagamento do app por Pix ou cartão de crédito ou débito, dentro do app; liberação em até 1 dia útil após a confirmação.</p>
   </section>
 
@@ -927,7 +1032,7 @@ footer{border-top:1px solid var(--line-d)}
       <div class="faq-grid">
       <details open><summary>Preciso ter um sistema de vendas?</summary><p>Não. Uma planilha de vendas já basta para começar: produtos parados, ranking de vendas e melhor dia saem dela. Cada leitura a mais pede um dado a mais — <b>lucro e margem</b> pedem os custos; <b>validade vencendo</b> pede a coluna de validade; <b>o que vai faltar</b> pede o estoque atual; <b>clientes sumidos</b> pedem nome e telefone do cliente. Se você tiver um sistema, usamos o relatório exportado dele.</p></details>
       <details><summary>Minha planilha é uma bagunça. Serve?</summary><p>Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher. Se faltar algum dado importante, a gente avisa o que faltou em vez de inventar número.</p></details>
-      <details><summary>Como funciona o diagnóstico grátis?</summary><p>Você manda a planilha pelo WhatsApp (Excel, CSV ou Google Planilhas exportado, até 10 MB) e recebe em até <b>48 horas úteis</b> os 3 principais achados, por mensagem. Antes de enviar, retire senhas, dados bancários, CPF e telefones que não sejam necessários. A planilha é usada só para o diagnóstico, acessada só pelos sócios do Giro e apagada em até 30 dias depois do resultado — ou antes, se você pedir.</p></details>
+      <details><summary>Como funciona o diagnóstico grátis?</summary><p>Você manda a planilha pelo WhatsApp (Excel, CSV ou planilha do Google Planilhas exportada, até 10 MB) e recebe em até <b>48 horas úteis</b> os 3 principais achados, por mensagem. Antes de enviar, retire senhas, dados bancários, CPF e telefones que não sejam necessários. A planilha é usada só para o diagnóstico, acessada só pelos sócios do Giro e apagada em até 30 dias depois do resultado — ou antes, se você pedir.</p></details>
       <details><summary>Meus dados ficam seguros?</summary><p>O painel abre só com o seu login. As planilhas ficam guardadas no Supabase (serviço de banco de dados) e só são acessadas por você e, quando necessário para suporte ou diagnóstico, pelos sócios do Giro. Não vendemos seus dados. Você pode pedir uma cópia e a exclusão a qualquer momento, como prevê a LGPD — os detalhes estão em <a href="privacidade.html">privacidade e termos</a>.</p></details>
       <details><summary>Como funciona o teste grátis do app?</summary><p>Você coloca seu e-mail, recebe um código de acesso e já entra — confira também spam e promoções. São 7 dias com tudo liberado, sem cartão. No 8º dia o acesso pausa, nada é cobrado e suas planilhas continuam guardadas.</p></details>
       <details><summary>Como pago depois do teste? Posso assinar direto?</summary><p>Pode assinar direto, sem passar pelo teste: escolha o período nos planos e toque em “Assinar”. Dentro do app, o pagamento é por <b>Pix ou cartão de crédito ou débito</b>, pelo link de pagamento; depois de pagar, toque em “Já paguei — avisar o Giro”. A liberação acontece em <b>até 1 dia útil</b> após a confirmação do pagamento, e você recebe a confirmação por e-mail ou WhatsApp. Quem começa pelo teste paga do mesmo jeito quando os 7 dias acabam.</p></details>
@@ -935,7 +1040,7 @@ footer{border-top:1px solid var(--line-d)}
       <details><summary>Como são as 5 vagas de lançamento?</summary><p>Os 5 primeiros lojistas que <b>fecharem</b> o painel sob medida, na ordem de fechamento, pagam 30% a menos. A vaga se confirma no fechamento, não na conversa. Se depois você quiser contar como foi, a gente publica com a sua autorização — mas o depoimento é <b>opcional</b>: quem não quiser, mantém o desconto do mesmo jeito.</p></details>
       <details><summary>Como é o treinamento do painel sob medida?</summary><p>Presencial, na sua loja, em Taboão da Serra e Sorocaba (1 hora para 1 loja; 2 horas para mais de uma). Mostramos como lançar as vendas, como ler o painel e o que fazer com cada número, e você fica com um vídeo e um guia em PDF. Fora dessas cidades, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar.</p></details>
       <details><summary>Quanto tempo leva?</summary><p>O diagnóstico grátis sai em até 48 horas úteis depois que a planilha chega. O painel sob medida fica pronto entre 7 e 15 dias úteis, contados da entrega da planilha completa.</p></details>
-      <details><summary>Qual a diferença entre o painel sob medida e o Giro App?</summary><p>No painel sob medida, a gente organiza a sua planilha, monta o painel e treina você na loja (R$ 1.990 para 1 loja; R$ 3.990 para até 3 lojas). O Giro App é o caminho rápido: você mesmo sobe a planilha e vê os números na hora, por R$ 49,90 por mês, ou menos nos planos semestral e anual.</p></details>
+      <details><summary>Qual a diferença entre o painel sob medida e o Giro App?</summary><p>No painel sob medida, a gente organiza a sua planilha, monta o painel e treina você na loja (R$ 1.990 para 1 loja; R$ 3.990 para até 3 lojas). O Giro App é o caminho rápido: você mesmo sobe a planilha e vê os números em minutos, por R$ 49,90 por mês, ou menos nos planos semestral e anual.</p></details>
       <details><summary>Atendem a minha cidade?</summary><p>Estamos em Taboão da Serra e Sorocaba (SP). O diagnóstico, o app e o painel funcionam a distância para qualquer cidade; o treinamento presencial é nessas duas cidades, e fora delas combinamos vídeo ou deslocamento antes de fechar.</p></details>
       </div>
     </div>
@@ -948,14 +1053,14 @@ footer{border-top:1px solid var(--line-d)}
     <div style="position:relative;width:132px;height:132px"><svg class="seal" width="132" height="132" viewBox="0 0 132 132" aria-hidden="true" style="position:absolute;inset:0">
       <defs><path id="sealPath" d="M66 66 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs>
       <circle cx="66" cy="66" r="64" fill="none" stroke="rgba(255,255,255,.15)"/>
-      <text font-family="Geist Mono, monospace" font-size="11" fill="#A1A1AA"><textPath href="#sealPath" textLength="312" lengthAdjust="spacing">GIRE O ESTOQUE • VEJA O LUCRO •</textPath></text>
+      <text font-family="ui-monospace, monospace" font-size="11" fill="#A1A1AA"><textPath href="#sealPath" textLength="312" lengthAdjust="spacing">GIRE O ESTOQUE • VEJA O LUCRO •</textPath></text>
       
     </svg><svg width="56" height="56" aria-hidden="true" style="position:absolute;left:38px;top:38px" viewBox="60 38 392 392"><defs><linearGradient id="gaSeal" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#047857"/><stop offset=".55" stop-color="#10B981"/><stop offset="1" stop-color="#6EE7B7"/></linearGradient></defs><path d="M352.4 141.1 A150 150 0 1 1 282.0 108.3" fill="none" stroke="url(#gaSeal)" stroke-width="36" stroke-linecap="round"/><rect class="" x="180.4" y="278.0" width="38" height="78" rx="16" fill="#F4F2EE"/><rect class="" x="240.4" y="224.0" width="38" height="132" rx="16" fill="#F4F2EE"/><rect x="300.4" y="120" width="38" height="236" rx="16" fill="#FBBF24"/><path d="M319.4 58 L363.4 124 L275.4 124 Z" fill="#FBBF24" stroke="#FBBF24" stroke-width="10" stroke-linejoin="round"/></svg></div>
     <h2 data-reveal>Mande sua planilha. Em até 15 dias, sua loja <span class="it" style="color:var(--em)">gira.</span></h2>
     <p data-reveal="2">Lançamento: os <strong>5 primeiros lojistas que fecharem pagam 30% a menos</strong> no painel sob medida. Depoimento depois, só se você quiser — nunca é condição para o desconto.</p>
-    <a class="shine js-wa" data-msg="Olá! Vim pelo site do Giro e quero saber mais." href="#contato" data-reveal="3" aria-label="Conversar com o Giro no WhatsApp"><span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke="#34D399" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="8.5" cy="10.5" r="1.2" fill="#34D399"/><circle cx="12" cy="10.5" r="1.2" fill="#34D399"/><circle cx="15.5" cy="10.5" r="1.2" fill="#34D399"/></svg>Chamar no WhatsApp</span></a>
+    <a class="shine js-wa" data-msg="Olá! Vim pelo site do Giro e quero saber mais." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Giro%20e%20quero%20saber%20mais." target="_blank" rel="noopener" data-reveal="3" aria-label="Conversar com o Giro no WhatsApp"><span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke="#34D399" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="8.5" cy="10.5" r="1.2" fill="#34D399"/><circle cx="12" cy="10.5" r="1.2" fill="#34D399"/><circle cx="15.5" cy="10.5" r="1.2" fill="#34D399"/></svg>Chamar no WhatsApp</span></a>
     <span class="sign">Diagnóstico grátis em até 48 horas úteis, sem compromisso.</span>
-    <noscript><p class="sign">Sem JavaScript? Fale com a gente por e-mail: <a href="mailto:marcos7ut@gmail.com">marcos7ut@gmail.com</a></p></noscript>
+    <noscript><p class="sign">Prefere e-mail? <a href="mailto:marcos7ut@gmail.com">marcos7ut@gmail.com</a></p></noscript>
   </div>
 </section>
 </main>
@@ -963,7 +1068,7 @@ footer{border-top:1px solid var(--line-d)}
 <footer><div class="wrap foot">
   <div class="foot-top">
     <a class="brand" href="#topo" aria-label="giro, voltar ao início"><svg width="32" height="32" aria-hidden="true" viewBox="60 38 392 392"><path d="M352.4 141.1 A150 150 0 1 1 282.0 108.3" fill="none" stroke="url(#gaNav)" stroke-width="36" stroke-linecap="round"/><rect x="180.4" y="278.0" width="38" height="78" rx="16" fill="#F4F2EE"/><rect x="240.4" y="224.0" width="38" height="132" rx="16" fill="#F4F2EE"/><rect x="300.4" y="120" width="38" height="236" rx="16" fill="#FBBF24"/><path d="M319.4 58 L363.4 124 L275.4 124 Z" fill="#FBBF24" stroke="#FBBF24" stroke-width="10" stroke-linejoin="round"/></svg><span>giro<b>.</b></span></a>
-    <p class="foot-tag">Painéis de vendas para lojistas</p>
+    <p class="foot-tag">Painéis de vendas para lojistas de todo o Brasil — a distância, e presencial em Taboão da Serra e Sorocaba (SP)</p>
   </div>
   <ul class="foot-people" aria-label="Sócios">
     <li><strong>Marcos Lima</strong><span>Taboão da Serra, SP</span></li>
@@ -973,7 +1078,7 @@ footer{border-top:1px solid var(--line-d)}
   <div class="foot-bottom"><span>© 2026 Giro</span><span>Os exemplos desta página são ilustrativos, com números fictícios.</span></div>
 </div></footer>
 
-<a class="float js-wa" id="float" data-msg="Olá! Vim pelo site do Giro e quero saber mais." href="#contato" aria-label="Conversar com o Giro no WhatsApp" title="Fale com a gente no WhatsApp">
+<a class="float js-wa" id="float" data-msg="Olá! Vim pelo site do Giro e quero saber mais." href="https://wa.me/5511954810927?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Giro%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Conversar com o Giro no WhatsApp" title="Fale com a gente no WhatsApp">
   <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.3 20.7l4.4-1.1A8.8 8.8 0 1 0 12 3.2z" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linejoin="round"/><circle cx="8.4" cy="12" r="1.15" fill="#34D399"/><circle cx="12" cy="12" r="1.15" fill="#FBBF24"/><circle cx="15.6" cy="12" r="1.15" fill="#34D399"/></svg></span>
 </a>
 
@@ -994,15 +1099,20 @@ footer{border-top:1px solid var(--line-d)}
   const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
   const $ = (s, r = document) => r.querySelector(s);
 
-  /* Links de WhatsApp montados aqui, para o número não aparecer no texto da página */
+  /* WhatsApp: o href já vem pronto no HTML (funciona sem JavaScript);
+     aqui só garantimos a mensagem de cada seção. O número é o canal público de contato. */
   document.querySelectorAll('.js-wa').forEach(a => {
     a.href = `https://wa.me/${WHATS}?text=${encodeURIComponent(a.dataset.msg)}`;
     a.target = '_blank'; a.rel = 'noopener';
   });
 
   /* Revelação ao rolar */
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-  document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+    document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in'));
+  }
 
   /* Contador do medidor */
   const metric = $('#metric');
@@ -1058,9 +1168,13 @@ footer{border-top:1px solid var(--line-d)}
 
   /* Acender a luz */
   const luz = $('#luz'), sw = $('#switch'), swl = $('#switchLabel');
+  const sheetAntes = $('#sheetAntes'), boardDepois = $('#boardDepois');
   sw.addEventListener('click', () => {
     const on = !luz.classList.contains('on');
-    luz.classList.toggle('on', on); sw.setAttribute('aria-checked', on); swl.textContent = on ? 'Luz acesa' : 'Acender a luz';
+    luz.classList.toggle('on', on); sw.setAttribute('aria-checked', String(on));
+    swl.textContent = on ? 'Luz acesa' : 'Acender a luz';
+    sheetAntes.setAttribute('aria-hidden', String(on));
+    boardDepois.setAttribute('aria-hidden', String(!on));
   });
 
   /* Simulador */
@@ -1077,86 +1191,69 @@ footer{border-top:1px solid var(--line-d)}
   ids.forEach(i => inp[i].addEventListener('input', sim)); sim();
 
   /* Ramos */
-  const G = 'linear-gradient(180deg,#34D399,#047857)', M = '#2A2E35', A = '#FBBF24', R = '#FB7185';
   const SEGS = [
     { id: 'moda', art: 'uma loja de', nome: 'Moda', img: 'giro-moda.webp', alt: 'Loja de roupas com araras, calças dobradas e sapatos em prateleiras', tint: '#FCE7F3', ink: '#9D174D',
       ico: 'M12 6a2 2 0 1 1 2 2c-1 .5-2 1-2 2v1M12 11L3 17.5h18z',
       dor: 'A coleção passada ocupa a vitrine e o caixa, e eu só percebo na liquidação.',
-      itens: ['Peças dormindo há mais de 30 dias — por tamanho e cor, se a planilha traz esses dados', 'Quais vendedores convertem mais e com que ticket (com a coluna de vendedor)', 'O dia em que a loja realmente vende — e o horário, se a planilha traz a hora da venda'],
-      kpis: [['Peças paradas', '148'], ['Ticket médio', 'R$ 182'], ['Melhor dia', 'Sábado']],
-      grafico: 'VENDAS POR DIA DA SEMANA', eixo: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'], barras: [[38, M], [42, M], [40, M], [51, M], [70, M], [100, G], [24, M]],
-      alerta: 'Jaqueta corta-vento: 23 peças sem venda há 45 dias' },
+      itens: ['Peças dormindo há mais de 30 dias — por tamanho e cor, se a planilha traz esses dados', 'Quais vendedores vendem mais e com que valor médio por venda (o ticket médio), com a coluna de vendedor', 'O dia em que a loja realmente vende — e o horário, se a planilha traz a hora da venda'], },
     { id: 'mercado', art: 'um', nome: 'Mercadinho', img: 'giro-mercado.webp', alt: 'Corredor de mercado com prateleiras cheias de arroz e grãos', tint: '#FEF3C7', ink: '#92400E',
       ico: 'M3 4h3l2.5 11h10L21 8H8M10 20h.01M18 20h.01',
       dor: 'O que mais gira acaba no fim de semana e o cliente compra no vizinho.',
-      itens: ['Itens com risco de faltar antes da próxima entrega (precisa do estoque atual)', 'Margem por categoria, não só faturamento (precisa dos custos)', 'Produtos perto do vencimento que precisam de oferta já (precisa da validade)'],
-      kpis: [['Risco de faltar', '12 itens'], ['Margem média', '21%'], ['Vencem em 7 dias', '37']],
-      grafico: 'RANKING DE MARGEM', eixo: ['Pães', 'Frios', 'Doces', 'Grãos', 'Carne', 'Refri', 'Leite'], barras: [[92, G], [74, M], [66, M], [58, M], [40, M], [33, M], [18, R]],
-      alerta: 'Leite integral acaba na sexta no ritmo atual' },
+      itens: ['Itens com risco de faltar antes da próxima entrega (precisa do estoque atual)', 'Margem por categoria, não só faturamento (precisa dos custos)', 'Produtos perto do vencimento que precisam de oferta já (precisa da validade)'], },
     { id: 'farmacia', art: 'uma', nome: 'Farmácia', img: 'giro-farmacia.webp', alt: 'Prateleiras de farmácia com caixas e frascos de remédios', tint: '#D1FAE5', ink: '#065F46',
       ico: 'M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z',
       dor: 'Faltou o item que o cliente compra todo mês e ele mudou de farmácia.',
-      itens: ['Clientes que compravam todo mês e não voltaram (precisa de nome e telefone do cliente)', 'Itens de maior saída com risco de faltar (precisa do estoque atual)', 'Vendas por balconista, se a planilha traz quem atendeu'],
-      kpis: [['Clientes sumidos', '64'], ['Abaixo do mínimo', '19'], ['Receitas no mês', '412']],
-      grafico: 'CLIENTES QUE VOLTAM TODO MÊS', eixo: ['Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out'], barras: [[80, M], [84, M], [82, M], [79, M], [71, M], [66, R], [60, R]],
-      alerta: '64 clientes que compravam todo mês não voltaram' },
+      itens: ['Clientes que compravam todo mês e não voltaram (precisa de nome e telefone do cliente)', 'Itens de maior saída com risco de faltar (precisa do estoque atual)', 'Vendas por balconista, se a planilha traz quem atendeu'], },
     { id: 'pet', art: 'um', nome: 'Pet shop', img: 'giro-pet.webp', alt: 'Gato sentado sobre sacos de ração empilhados em um pet shop', tint: '#E0E7FF', ink: '#3730A3',
       ico: 'M5 9a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M8.5 6a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M12.5 6a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M16 9a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M12 12c-3 0-5.5 3.5-5.5 5.5 0 1.5 1.2 2.5 2.7 2.5 1.2 0 1.8-.6 2.8-.6s1.6.6 2.8.6c1.5 0 2.7-1 2.7-2.5 0-2-2.5-5.5-5.5-5.5z',
       dor: 'A ração de 15 kg acaba no sábado e o tutor não espera até segunda.',
-      itens: ['Quando cada cliente deve voltar para recomprar (precisa de nome e telefone do cliente)', 'Ração e itens de giro com risco de faltar (precisa do estoque atual)', 'Produtos que saem juntos, para montar combos'],
-      kpis: [['Recompras na semana', '87'], ['Risco de faltar', '9 itens'], ['Combo campeão', 'Ração + petisco']],
-      grafico: 'VENDAS POR DIA DA SEMANA', eixo: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'], barras: [[45, M], [38, M], [52, M], [60, M], [78, M], [100, G], [20, R]],
-      alerta: '18 tutores devem recomprar ração até sábado' },
+      itens: ['Quando cada cliente deve voltar para recomprar (precisa de nome e telefone do cliente)', 'Ração e itens de giro com risco de faltar (precisa do estoque atual)', 'Produtos que saem juntos, para montar combos'], },
     { id: 'food', art: 'uma', nome: 'Lanchonete', img: 'giro-food.webp', alt: 'Hambúrgueres com batata frita servidos em tábuas de madeira', tint: '#FFEDD5', ink: '#9A3412',
       ico: 'M4 10a8 5 0 0 1 16 0zM3 13h18M4 16h16v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z',
       dor: 'Compro ingrediente no achismo e jogo comida fora toda semana.',
-      itens: ['Pratos que mais vendem e os que só dão trabalho', 'Movimento por hora, se a planilha traz a hora do pedido', 'Margem por prato, quando a planilha traz o custo dos ingredientes'],
-      kpis: [['Prato campeão', 'X-tudo'], ['Horário de pico', '19h–21h'], ['Desperdício no mês', 'R$ 1,2 mil']],
-      grafico: 'PEDIDOS POR HORA', eixo: ['11h', '13h', '15h', '17h', '19h', '21h', '23h'], barras: [[40, M], [58, M], [16, M], [24, M], [88, A], [100, A], [42, M]],
-      alerta: 'Alface: comprada 40% acima do que foi usado na semana' },
+      itens: ['Pratos que mais vendem e os que só dão trabalho', 'Movimento por hora, se a planilha traz a hora do pedido', 'Margem por prato, quando a planilha traz o custo dos ingredientes'], },
     { id: 'obra', art: 'uma loja de', nome: 'Construção', img: 'giro-obra.webp', alt: 'Estante cheia de tubos e barras de metal', tint: '#E7E5E4', ink: '#44403C',
       ico: 'M3 5h18v14H3zM3 9.7h18M3 14.3h18M9 5v4.7M15 5v4.7M6 9.7v4.6M12 9.7v4.6M18 9.7v4.6M9 14.3V19M15 14.3V19',
       dor: 'Tenho capital preso em item pesado que não sai, enquanto falta o básico.',
-      itens: ['Curva ABC: os poucos itens que trazem a maior parte da receita', 'Itens dormindo que ocupam espaço e dinheiro', 'Clientes que pararam de comprar (precisa de nome e telefone do cliente)'],
-      kpis: [['Capital parado', 'R$ 84 mil'], ['Itens curva A', '126'], ['Clientes sumidos', '43']],
-      grafico: 'RANKING DE RECEITA', eixo: ['Areia', 'Ferro', 'Tubos', 'Fios', 'Tinta', 'Telha', 'Pisos'], barras: [[100, G], [64, M], [41, M], [28, M], [17, M], [11, M], [6, R]],
-      alerta: 'Porcelanato 90×90: R$ 22 mil parados há 120 dias' }
+      itens: ['Curva ABC, em linguagem simples: separar os poucos itens que trazem a maior parte da receita dos que quase não vendem', 'Itens dormindo que ocupam espaço e dinheiro', 'Clientes que pararam de comprar (precisa de nome e telefone do cliente)'], }
   ];
   const tabs = $('#tabs'), photo = $('#segPhoto');
-  const imgs = SEGS.map(() => { const im = new Image(); im.alt = ''; im.decoding = 'async'; photo.prepend(im); return im; });
-  let photosOn = false;
-  const loadPhoto = i => { if (!imgs[i].src) imgs[i].src = SEGS[i].img; };
-  const loadAll = () => { if (photosOn) return; photosOn = true; SEGS.forEach((_, i) => loadPhoto(i)); };
-  new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { loadAll(); o.disconnect(); } }, { rootMargin: '900px 0px' }).observe(photo);
-  const bars = $('#segBars');
-  const axis = $('#segAxis');
-  for (let i = 0; i < 8; i++) { bars.appendChild(document.createElement('span')); axis.appendChild(document.createElement('span')); }
-  const swapTxt = ['#segTxt', '#segItens', '#segKpis', '#segAlert'].map(s => $(s));
+  const imgs = SEGS.map(() => { const im = new Image(); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.setAttribute('aria-hidden', 'true'); photo.prepend(im); return im; });
+  /* só a foto do ramo escolhido é baixada; as outras esperam o toque na aba */
+  let photoWanted = false;
+  const loadPhoto = i => { if (photoWanted && !imgs[i].src) imgs[i].src = SEGS[i].img; };
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { photoWanted = true; loadPhoto(Math.max(cur, 0)); o.disconnect(); } }, { rootMargin: '600px 0px' }).observe(photo);
+  } else { photoWanted = true; }
+  const swapTxt = ['#segTxt', '#segItens'].map(s => $(s));
   let cur = -1;
   const show = i => {
     if (i === cur) return; const s = SEGS[i]; const first = cur < 0; cur = i;
     [...tabs.children].forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
     $('#segPanel').setAttribute('aria-labelledby', 'tab-' + s.id);
     loadPhoto(i);
-    imgs.forEach((im, j) => { im.classList.toggle('on', j === i); im.alt = j === i ? s.alt : ''; });
+    imgs.forEach((im, j) => { im.classList.toggle('on', j === i); im.alt = j === i ? s.alt : ''; im.setAttribute('aria-hidden', String(j !== i)); });
     const segCta = $('#segCta'); $('#segCtaName').textContent = s.nome.toLowerCase();
     segCta.href = `https://wa.me/${WHATS}?text=${encodeURIComponent(`Olá! Tenho ${s.art} ${s.nome.toLowerCase()} e quero o diagnóstico grátis da minha planilha.`)}`;
     $('#segIcoBg').style.background = s.tint; const ic = $('#segIco'); ic.setAttribute('d', s.ico); ic.setAttribute('stroke', s.ink);
     const fill = () => {
       $('#segName').textContent = s.nome; $('#segDor').textContent = `“${s.dor}”`;
       $('#segItens').innerHTML = ''; s.itens.forEach(t => { const li = document.createElement('li'); li.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:none;margin-top:1px"><circle cx="12" cy="12" r="11" fill="#D1FAE5"/><path d="M7.5 12.5l3 3L17 9" stroke="#047857" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'; li.append(t); $('#segItens').append(li); });
-      $('#segKpis').innerHTML = ''; s.kpis.forEach(([l, v]) => { const d = document.createElement('div'); d.className = 'kpi'; const a = document.createElement('span'); a.textContent = l; const b = document.createElement('strong'); b.textContent = v; d.append(a, b); $('#segKpis').append(d); });
-      $('#segDashName').textContent = s.nome; $('#segChart').textContent = s.grafico; $('#segAlert').textContent = s.alerta;
       swapTxt.forEach(el => el.classList.remove('out'));
     };
-    [...bars.children].forEach((b, j) => { const v = s.barras[j]; b.style.display = v ? '' : 'none'; if (v) { b.style.height = v[0] + '%'; b.style.background = v[1]; } });
-    [...axis.children].forEach((a, j) => { const v = s.barras[j]; a.style.display = v ? '' : 'none'; a.textContent = (s.eixo && s.eixo[j]) || ''; a.classList.toggle('hl', !!v && v[1] !== M); });
     if (first || reduce) fill(); else { swapTxt.forEach(el => el.classList.add('out')); setTimeout(fill, 220); }
   };
   SEGS.forEach((s, i) => {
     const b = document.createElement('button'); b.className = 'tab'; b.type = 'button'; b.id = 'tab-' + s.id; b.setAttribute('role', 'tab'); b.textContent = s.nome; b.setAttribute('aria-controls', 'segPanel');
     b.addEventListener('click', () => show(i));
-    b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = (i + (e.key === 'ArrowRight' ? 1 : SEGS.length - 1)) % SEGS.length; show(n); tabs.children[n].focus(); } });
+    b.addEventListener('keydown', e => {
+      let n = null;
+      if (e.key === 'ArrowRight') n = (i + 1) % SEGS.length;
+      else if (e.key === 'ArrowLeft') n = (i + SEGS.length - 1) % SEGS.length;
+      else if (e.key === 'Home') n = 0;
+      else if (e.key === 'End') n = SEGS.length - 1;
+      if (n !== null) { e.preventDefault(); show(n); tabs.children[n].focus(); }
+    });
     tabs.append(b);
   });
   show(0);
@@ -1225,8 +1322,8 @@ footer{border-top:1px solid var(--line-d)}
 
   /* Menu do celular */
   const menu = $('#menuM'), burger = $('#burger');
-  const openMenu = () => { menu.hidden = false; requestAnimationFrame(() => menu.classList.add('open')); document.body.classList.add('lock'); burger.setAttribute('aria-expanded', 'true'); setTimeout(() => $('#menuClose').focus(), 50); };
-  const closeMenu = () => { menu.classList.remove('open'); document.body.classList.remove('lock'); burger.setAttribute('aria-expanded', 'false'); setTimeout(() => { menu.hidden = true; }, 350); };
+  const openMenu = () => { menu.hidden = false; menu.inert = false; requestAnimationFrame(() => menu.classList.add('open')); document.body.classList.add('lock'); burger.setAttribute('aria-expanded', 'true'); setTimeout(() => $('#menuClose').focus(), 50); };
+  const closeMenu = () => { menu.classList.remove('open'); document.body.classList.remove('lock'); burger.setAttribute('aria-expanded', 'false'); setTimeout(() => { menu.hidden = true; menu.inert = true; }, 350); };
   burger.addEventListener('click', openMenu);
   $('#menuClose').addEventListener('click', () => { closeMenu(); burger.focus(); });
   menu.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', closeMenu));
@@ -1280,6 +1377,13 @@ footer{border-top:1px solid var(--line-d)}
 const alvos=['app','simulador','contato'].map(i=>document.getElementById(i)).filter(Boolean);const vis=new Set();
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));f.classList.toggle('oculto',vis.size>0)},{threshold:.15});
 alvos.forEach(a=>io.observe(a));})();
+</script>
+<script>
+/* Service worker: guarda a casca do site para abrir rápido e funcionar offline.
+   HTML é sempre buscado na rede primeiro, para nunca prender versão velha. */
+if ('serviceWorker' in navigator) {
+  addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
 </script>
 </body>
 </html>

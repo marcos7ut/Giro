@@ -32,12 +32,13 @@
 html,body{margin:0;height:100%;background:#07080A;overflow:hidden}
 /* a moldura e a barra "Built with Streamlit" ficam fora da tela (a página do app já tem folga embaixo) */
 iframe{position:fixed;top:-3px;left:-3px;width:calc(100% + 6px);height:calc(100% + 52px);border:0;background:#07080A}
-#c{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;background:#07080A;color:#A1A1AA;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;transition:opacity .5s}
-#c.x{opacity:0;pointer-events:none}
+:focus-visible{outline:3px solid #FBBF24;outline-offset:3px}
+#c{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;background:#07080A;color:#A1A1AA;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;transition:opacity .5s,visibility .5s}
+#c.x{opacity:0;pointer-events:none;visibility:hidden}
 #c img{width:84px;height:84px;border-radius:22px;animation:p 1.6s ease-in-out infinite}
 #c b{color:#F4F2EE;font-size:22px;letter-spacing:-.02em}#c b i{color:#34D399;font-style:normal}
-#c a{color:#6EE7B7}
-#c small{max-width:320px;font-size:13px;color:#85858E}
+#c a{color:#6EE7B7;display:inline-block;padding:8px 2px;margin:-8px 0}
+#c small{max-width:340px;font-size:13.5px;color:#A1A1AA}
 @keyframes p{50%{transform:scale(.92);opacity:.75}}
 @media (prefers-reduced-motion:reduce){#c img{animation:none}#c{transition:none}}
 </style>
