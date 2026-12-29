@@ -65,11 +65,11 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Preciso ter um sistema de vendas?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Uma planilha de vendas já basta. Se você tiver um sistema, usamos o relatório exportado dele." } },
+        { "@type": "Question", "name": "Preciso ter um sistema de vendas?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Uma planilha de vendas já basta para começar: produtos parados e ranking de vendas saem dela. Lucro e margem pedem os custos; validade pede a coluna de validade; previsão de falta pede o estoque; clientes sumidos pedem nome e telefone do cliente. Se você tiver um sistema, usamos o relatório exportado dele." } },
         { "@type": "Question", "name": "Minha planilha é uma bagunça. Serve?", "acceptedAnswer": { "@type": "Answer", "text": "Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher." } },
-        { "@type": "Question", "name": "Meus dados ficam seguros?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O painel abre só para quem você autorizar. Seus dados são usados só para montar o seu painel, não são compartilhados com ninguém e são apagados quando você pedir, como prevê a LGPD." } },
-        { "@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": { "@type": "Answer", "text": "O diagnóstico grátis sai em até 48 horas. O painel completo fica pronto entre 7 e 15 dias, conforme o plano." } },
-        { "@type": "Question", "name": "Como funciona o teste grátis do app?", "acceptedAnswer": { "@type": "Answer", "text": "Você coloca seu e-mail, recebe um código de acesso e já entra. São 7 dias com tudo liberado, sem cartão e sem compromisso. Depois, se quiser continuar, escolhe um plano." } }
+        { "@type": "Question", "name": "Meus dados ficam seguros?", "acceptedAnswer": { "@type": "Answer", "text": "O painel abre só com o seu login. Suas planilhas ficam guardadas no Supabase e só são acessadas por você e, quando necessário para suporte ou diagnóstico, pelos sócios do Giro. Não vendemos seus dados. Você pode pedir cópia e exclusão, como prevê a LGPD." } },
+        { "@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": { "@type": "Answer", "text": "O diagnóstico grátis sai em até 48 horas úteis depois que a planilha chega. O painel sob medida fica pronto entre 7 e 15 dias úteis, contados da entrega da planilha completa." } },
+        { "@type": "Question", "name": "Como funciona o teste grátis do app?", "acceptedAnswer": { "@type": "Answer", "text": "Você coloca seu e-mail, recebe um código de acesso e já entra (confira também a caixa de spam). São 7 dias com tudo liberado, sem cartão. No 8º dia o acesso pausa e nada é cobrado; suas planilhas continuam guardadas. Para continuar, assine dentro do app por Pix ou cartão de crédito ou débito: a liberação acontece em até 1 dia útil após a confirmação do pagamento, sem renovação automática." } }
       ]
     }
   ]
@@ -291,6 +291,20 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .sim-rows div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:12px}
 .sim-rows span:first-child{color:var(--mu-d)}
 .disc{font-size:13px;color:var(--mu-l);margin-top:18px}
+.sim-fig{display:flex;flex-direction:column;gap:4px;border-top:1px solid rgba(255,255,255,.1);padding-top:16px}
+.sim-fig:first-child{border-top:0;padding-top:0}
+.sim-fig .sim-total{font-size:clamp(34px,4vw,50px)}
+.sim-fig small{color:var(--mu-d);font-size:13.5px;line-height:1.45}
+.seg-note{font-size:13px;color:rgba(244,242,238,.75);margin-top:10px}
+.send-note{font-size:14px;line-height:1.6;color:var(--mu-d)}
+.send-note b{color:var(--tx-d)}
+.app-fine{font-size:13.5px;line-height:1.6;color:var(--mu-d)}
+.app-fine a{color:var(--em-l)}
+.plan-cta{display:flex;flex-direction:column;gap:10px;margin-top:auto}
+.plan-cta .btn{margin-top:0}
+.plan-alt{text-align:center;font-size:14.5px;color:var(--mu-l)}
+.plan-alt a{color:var(--em-d);font-weight:600}
+.pay-note{font-size:13.5px;line-height:1.6;color:var(--mu-l);border-top:1px solid var(--line-l2);padding-top:12px}
 
 /* ramos */
 .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:24px;max-width:960px}
@@ -395,7 +409,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   .cards4 .card{flex:0 0 80%;scroll-snap-align:start}
   .swipe-hint{display:block}
   .seg-photo{min-height:340px}
-  .seg-list{display:none}
+  .seg-list{padding:22px}
   .sstep small{display:none}
   .timeline li{padding:12px 14px}.timeline b{font-size:15px}
   .seg-dash .chart-bars{height:80px}
@@ -588,9 +602,9 @@ footer{border-top:1px solid var(--line-d)}
     <li><a href="#luz" data-close style="transition-delay:.04s"><span class="n">01</span><span><b>Antes e depois</b><small>Acenda a luz da sua loja</small></span></a></li>
     <li><a href="#simulador" data-close style="transition-delay:.08s"><span class="n">02</span><span><b>Simulador</b><small>Quanto está dormindo no seu estoque</small></span></a></li>
     <li><a href="#ramos" data-close style="transition-delay:.12s"><span class="n">03</span><span><b>Ramos</b><small>Moda, mercado, farmácia, pet e mais</small></span></a></li>
-    <li><a href="#enviar" data-close style="transition-delay:.16s"><span class="n">04</span><span><b>Como começar</b><small>Diagnóstico grátis em 48 horas</small></span></a></li>
+    <li><a href="#enviar" data-close style="transition-delay:.16s"><span class="n">04</span><span><b>Como começar</b><small>Diagnóstico grátis em 48 horas úteis</small></span></a></li>
     <li><a href="#app" data-close style="transition-delay:.18s"><span class="n">05</span><span><b>Teste grátis</b><small>Giro App · 7 dias, sem cartão</small></span></a></li>
-    <li><a href="#planos" data-close style="transition-delay:.2s"><span class="n">06</span><span><b>Planos</b><small>App a partir de R$ 37/mês · sob medida R$ 1.990</small></span></a></li>
+    <li><a href="#planos" data-close style="transition-delay:.2s"><span class="n">06</span><span><b>Planos</b><small>App a partir de R$ 37,42/mês · sob medida R$ 1.990</small></span></a></li>
     <li><a href="#duvidas" data-close style="transition-delay:.24s"><span class="n">07</span><span><b>Dúvidas</b><small>Sistema, dados, treinamento</small></span></a></li>
   </ul>
   <div class="sheet-cta">
@@ -608,14 +622,15 @@ footer{border-top:1px solid var(--line-d)}
     <div class="hero-txt">
       <span class="pill" data-reveal><span class="dot"></span>Painéis de vendas para lojistas</span>
       <h1 class="h1" data-reveal="2">Estoque parado é dinheiro <span class="it" style="color:var(--am)">dormindo.</span> Faça esse dinheiro <span class="it" style="color:var(--em)">girar.</span></h1>
-      <p class="lead" data-reveal="3">O Giro transforma as planilhas que você já usa em um painel no celular. Você vê o que encalhou, o que vai faltar, quem vende mais e qual dia dá lucro. Sem trocar de sistema.</p>
+      <p class="lead" data-reveal="3">O Giro transforma as planilhas que você já usa em um painel no celular. Você vê o que encalhou, o que vai faltar e quem vende mais — e, com os custos na planilha, qual dia dá lucro. Sem trocar de sistema.</p>
       <div class="ctas" data-reveal="4">
-        <a class="shine" href="#simulador"><span>Quanto estou perdendo? <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="shine" href="#enviar"><span>Quero meu diagnóstico grátis <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#FBBF24" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <a class="btn btn-ghost" href="#app">Testar grátis por 7 dias</a>
       </div>
       <div class="checks" data-reveal="4">
         <span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Funciona com Excel e Google Planilhas</span>
         <span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Teste grátis por 7 dias, sem cartão</span>
+        <span><a href="#simulador" style="color:var(--em-l)">Quanto estou perdendo? Faça a conta →</a></span>
       </div>
     </div>
 
@@ -733,18 +748,18 @@ footer{border-top:1px solid var(--line-d)}
     </div>
     <div class="sim" data-reveal>
       <form class="sim-in" onsubmit="return false">
-        <div class="field"><div class="field-top"><label for="est">Valor do seu estoque</label><output for="est" id="o-est"></output></div><input id="est" type="range" min="10000" max="1000000" step="10000" value="150000"></div>
-        <div class="field"><div class="field-top"><label for="par">Quanto dele está parado há mais de 60 dias</label><output for="par" id="o-par"></output></div><input id="par" type="range" min="0" max="50" step="1" value="20"></div>
-        <div class="field"><div class="field-top"><label for="fal">Vendas perdidas por semana por falta de produto</label><output for="fal" id="o-fal"></output></div><input id="fal" type="range" min="0" max="60" step="1" value="8"></div>
-        <div class="field"><div class="field-top"><label for="tic">Ticket médio de uma venda</label><output for="tic" id="o-tic"></output></div><input id="tic" type="range" min="10" max="1000" step="5" value="90"></div>
+        <div class="field"><div class="field-top"><label for="est">Valor do seu estoque</label><output for="est" id="o-est"></output></div><input id="est" type="range" min="5000" max="1000000" step="5000" value="60000"></div>
+        <div class="field"><div class="field-top"><label for="par">Quanto dele está parado há mais de 60 dias</label><output for="par" id="o-par"></output></div><input id="par" type="range" min="0" max="50" step="1" value="15"></div>
+        <div class="field"><div class="field-top"><label for="fal">Vendas perdidas por semana por falta de produto</label><output for="fal" id="o-fal"></output></div><input id="fal" type="range" min="0" max="60" step="1" value="3"></div>
+        <div class="field"><div class="field-top"><label for="tic">Ticket médio de uma venda</label><output for="tic" id="o-tic"></output></div><input id="tic" type="range" min="10" max="1000" step="5" value="70"></div>
       </form>
       <div class="sim-out" aria-live="polite">
-        <div><span class="kicker" style="color:var(--ro);font-size:13px">Dinheiro em jogo em 12 meses</span><div class="sim-total" id="o-total" style="margin-top:10px">R$ 0</div></div>
-        <div class="sim-rows"><div><span>Dormindo no estoque</span><span id="o-parado"></span></div><div><span>Vendas que foram para o concorrente</span><span id="o-perdido"></span></div></div>
-        <a class="btn btn-amber" href="#planos">Quero fazer esse dinheiro girar</a>
+        <div class="sim-fig"><span class="kicker" style="color:var(--ro);font-size:13px">Capital preso hoje no estoque parado</span><div class="sim-total" id="o-parado" style="margin-top:8px">R$ 0</div><small>É dinheiro seu, já gasto, esperando na prateleira. Não é uma perda nova: é capital que pode voltar a girar.</small></div>
+        <div class="sim-fig"><span class="kicker" style="color:var(--am);font-size:13px">Vendas perdidas em 12 meses por falta de produto</span><div class="sim-total" id="o-perdido" style="margin-top:8px">R$ 0</div><small>É faturamento que deixou de entrar ao longo do ano, no ritmo que você informou.</small></div>
+        <a class="btn btn-amber" href="#enviar">Quero o diagnóstico com os meus números</a>
       </div>
     </div>
-    <p class="disc">Simulação feita apenas com os números que você informou. Não é estimativa de mercado nem garantia de resultado.</p>
+    <p class="disc">Simulação feita apenas com os números que você informou. Os dois valores são coisas diferentes — capital preso hoje e vendas perdidas ao longo do ano — por isso não somamos os dois num número só. Não é estimativa de mercado nem garantia de resultado.</p>
   </section>
 
   <!-- ================= RAMOS ================= -->
@@ -757,7 +772,7 @@ footer{border-top:1px solid var(--line-d)}
     <div class="seg" role="tabpanel" id="segPanel" data-reveal="2">
       <div class="seg-photo" id="segPhoto">
         <span class="seg-tag"><i id="segIcoBg"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path id="segIco" d="" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>O que acontece hoje</span>
-        <div class="fade-swap" id="segTxt"><div class="seg-name" id="segName"></div><p class="seg-dor" id="segDor"></p></div>
+        <div class="fade-swap" id="segTxt"><div class="seg-name" id="segName"></div><p class="seg-dor" id="segDor"></p><p class="seg-note">Frase de exemplo, para ilustrar a dor do ramo — não é depoimento de cliente.</p></div>
       </div>
       <div class="seg-list">
         <span class="kicker">O que o Giro mostra</span>
@@ -778,15 +793,17 @@ footer{border-top:1px solid var(--line-d)}
     <div class="sec-head">
       <span class="kicker" style="color:var(--em-d)" data-reveal>Diagnóstico grátis</span>
       <h2 class="h2" data-reveal="2">Como mandar sua planilha em <span class="it">2 minutos.</span></h2>
-      <p class="lead" style="color:var(--mu-l)" data-reveal="3">Sem cadastro e sem formulário. Em até 48 horas você recebe 3 coisas que a sua planilha esconde.</p>
+      <p class="lead" style="color:var(--mu-l)" data-reveal="3">Sem cadastro e sem formulário. Em até <b>48 horas úteis</b> depois que a planilha chega, você recebe no WhatsApp 3 coisas que a sua planilha esconde — e o que faltou nela para enxergar o resto.</p>
     </div>
     <div class="send">
       <div class="send-steps">
-        <article class="sstep" data-reveal><span class="n">1</span><div><h3>Separe o arquivo</h3><p>A planilha onde você anota as vendas, de preferência com os últimos 3 meses. Pode estar bagunçada: organizar é com a gente.</p><small><span>Excel</span><span>Google Planilhas</span><span>CSV</span></small></div></article>
-        <article class="sstep" data-reveal="2"><span class="n">2</span><div><h3>Tem sistema? Exporte o relatório</h3><p>No sistema da loja, procure a opção <b style="color:var(--tx-l);font-weight:600">Relatório de vendas</b> ou <b style="color:var(--tx-l);font-weight:600">Exportar</b> e salve em Excel. Na Google Planilhas: Arquivo › Fazer download › Microsoft Excel.</p></div></article>
-        <article class="sstep" data-reveal="3"><span class="n">3</span><div><h3>Mande no WhatsApp</h3><p>Toque em <b style="color:var(--tx-l);font-weight:600">Mandar minha planilha</b> e envie o arquivo na conversa. Em até 48 horas você recebe 3 coisas que a sua planilha esconde, sem compromisso.</p></div></article>
+        <article class="sstep" data-reveal><span class="n">1</span><div><h3>Separe o arquivo</h3><p>A planilha onde você anota as vendas, de preferência com os últimos 3 meses, em arquivo de até 10 MB. Pode estar bagunçada: organizar é com a gente. Se tiver também estoque, custos, validade ou clientes, mande junto: cada dado a mais libera uma leitura a mais.</p><small><span>Excel (.xlsx/.xls)</span><span>Google Planilhas (exportado)</span><span>CSV</span></small></div></article>
+        <article class="sstep" data-reveal="2"><span class="n">2</span><div><h3>Tem sistema? Exporte o relatório</h3><p>No sistema da loja, procure a opção <b style="color:var(--tx-l);font-weight:600">Relatório de vendas</b> ou <b style="color:var(--tx-l);font-weight:600">Exportar</b> e salve em Excel. No Google Planilhas: Arquivo › Fazer download › Microsoft Excel.</p></div></article>
+        <article class="sstep" data-reveal="3"><span class="n">3</span><div><h3>Mande no WhatsApp</h3><p>Toque em <b style="color:var(--tx-l);font-weight:600">Mandar minha planilha</b> e envie o arquivo na conversa. Antes, <b style="color:var(--tx-l);font-weight:600">retire o que não precisa ir</b>: senhas, dados bancários, CPF e telefones que não sejam necessários para a leitura. Em até 48 horas úteis você recebe os 3 achados no WhatsApp, sem compromisso. Se a planilha vier incompleta, a gente avisa o que faltou em vez de inventar número.</p></div></article>
       </div>
-      <div class="send-cta" data-reveal="2"><a class="btn btn-amber js-wa" data-msg="Olá! Quero mandar minha planilha para o diagnóstico grátis." href="#contato">Mandar minha planilha</a><p>Prefere fazer sozinho? <a href="#app">Teste o app grátis por 7 dias →</a></p></div>
+      <div class="send-cta" data-reveal="2"><a class="btn btn-amber js-wa" data-msg="Olá! Quero mandar minha planilha para o diagnóstico grátis." href="#contato">Mandar minha planilha</a>
+      <p class="send-note"><b>Sua planilha fica só entre a gente.</b> Ela é usada apenas para o diagnóstico, acessada só pelos sócios do Giro, e apagada em até 30 dias depois do envio do resultado — ou antes, se você pedir. Não vendemos nem compartilhamos seus dados. Detalhes em <a href="privacidade.html">privacidade e termos</a>.</p>
+      <p>Prefere fazer sozinho? <a href="#app">Teste o app grátis por 7 dias →</a></p></div>
     </div>
   </section>
 
@@ -800,18 +817,19 @@ footer{border-top:1px solid var(--line-d)}
         <p class="lead">Suba a planilha da sua loja e, em minutos, veja onde está perdendo dinheiro. Sem cartão, sem senha: você só precisa do seu e-mail.</p>
         <ul class="app-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Produtos parados e quanto vendiam por mês</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Validade vencendo antes de dar tempo de vender</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>O que vai faltar nos próximos 7 dias</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clientes sumidos, com mensagem pronta no WhatsApp</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulador: o desconto ainda dá lucro?</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Validade vencendo antes de dar tempo de vender <span style="color:var(--mu-d)">(com a coluna de validade)</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>O que vai faltar nos próximos 7 dias <span style="color:var(--mu-d)">(com o estoque atual)</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clientes sumidos, com mensagem pronta no WhatsApp <span style="color:var(--mu-d)">(com nome e telefone do cliente)</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Simulador: o desconto ainda dá lucro? <span style="color:var(--mu-d)">(com os custos)</span></li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Relatório em PDF para imprimir ou mandar ao sócio</li>
         </ul>
-        <form class="app-form" action="app/" method="get" autocomplete="on">
+        <form class="app-form" id="appForm" action="app/" method="get" autocomplete="on">
           <label class="sr" for="appEmail">Seu e-mail</label>
           <input id="appEmail" name="email" type="email" inputmode="email" placeholder="seu e-mail" required>
           <button class="btn btn-amber" type="submit">Começar 7 dias grátis</button>
         </form>
-        <div class="app-note"><span>Código de acesso no e-mail</span><span>Funciona no celular</span><span>Cancele quando quiser</span>
+        <p class="app-fine">Ao começar, você concorda com os <a href="privacidade.html">termos de uso e a política de privacidade</a>. O código de acesso chega no seu e-mail em instantes — se não aparecer, confira <b>spam e promoções</b>. No <b>8º dia</b> o acesso pausa, nada é cobrado e suas planilhas continuam guardadas: para voltar, é só assinar dentro do app.</p>
+        <div class="app-note"><span>Código de acesso no e-mail</span><span>Funciona no celular</span><span>Sem renovação automática</span>
           <a href="app/">Já tenho conta →</a></div>
       </div>
       <div class="app-mock" aria-hidden="true">
@@ -833,7 +851,7 @@ footer{border-top:1px solid var(--line-d)}
     <div class="sec-head">
       <span class="kicker" style="color:var(--em-d)" data-reveal>Lançamento</span>
       <h2 class="h2" data-reveal="2">O primeiro depoimento pode ser <span class="it">da sua loja.</span></h2>
-      <p class="lead" style="color:var(--mu-l)" data-reveal="3">O Giro está começando, e a gente prefere não inventar elogio. Por isso abrimos <b style="color:var(--tx-l)">5 vagas de lançamento</b>: você paga 30% a menos no painel sob medida e, se gostar do resultado, conta aqui como foi.</p>
+      <p class="lead" style="color:var(--mu-l)" data-reveal="3">O Giro está começando, e a gente prefere não inventar elogio. Por isso abrimos <b style="color:var(--tx-l)">5 vagas de lançamento</b>: os 5 primeiros lojistas que fecharem o painel sob medida pagam 30% a menos, na ordem de fechamento. Se gostar do resultado, você <b style="color:var(--tx-l)">pode</b> contar aqui como foi — depoimento é opcional, nunca condição para o desconto.</p>
     </div>
     <!-- Os cartões são montados pelo script (lista DEPOIMENTOS e VAGAS_LIVRES). Este é o conteúdo para quem está sem JavaScript. -->
     <div class="dep" id="dep" data-reveal>
@@ -843,19 +861,19 @@ footer{border-top:1px solid var(--line-d)}
       <div class="dep-slot"><span class="dep-n">4</span><b>Vaga aberta</b><small>30% a menos no painel sob medida</small></div>
       <div class="dep-slot"><span class="dep-n">5</span><b>Vaga aberta</b><small>30% a menos no painel sob medida</small></div>
     </div>
-    <div class="seg-cta" id="depCta" data-reveal><p id="depTxt"><b>Restam 5 vagas.</b> Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.</p><a class="btn btn-amber js-wa" data-msg="Olá! Quero uma das 5 vagas de lançamento do Giro." href="#contato">Quero uma das vagas</a></div>
+    <div class="seg-cta" id="depCta" data-reveal><p id="depTxt"><b>Restam 5 vagas.</b> A vaga se confirma quando o painel é fechado, e o depoimento é opcional. Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.</p><a class="btn btn-amber js-wa" data-msg="Olá! Quero uma das 5 vagas de lançamento do Giro." href="#contato">Quero uma das vagas</a></div>
   </section>
 
   <!-- ================= PLANOS ================= -->
   <section class="sec wrap" id="planos">
     <div class="sec-head">
       <span class="kicker" data-reveal>Planos</span>
-      <h2 class="h2" data-reveal="2">Comece de graça. <span class="it">Escolha depois.</span></h2>
-      <p class="lead" style="color:var(--mu-l)" data-reveal="3">Todo mundo começa pelo diagnóstico grátis ou pelos 7 dias de teste do app. Depois você decide: fazer sozinho ou deixar com a gente.</p>
+      <h2 class="h2" data-reveal="2">Comece do <span class="it">seu jeito.</span></h2>
+      <p class="lead" style="color:var(--mu-l)" data-reveal="3">Você pode começar pelo diagnóstico grátis, pelos 7 dias de teste do app — ou assinar direto, se já sabe o que quer. Sem renovação automática em nenhum plano: cancelar é simplesmente não renovar, e o acesso vale até o fim do período pago.</p>
     </div>
 
     <ol class="path" data-reveal>
-      <li><span>1</span><div><b>Teste sem pagar</b><small>Diagnóstico grátis em 48 horas ou 7 dias de app</small></div></li>
+      <li><span>1</span><div><b>Teste sem pagar — ou assine direto</b><small>Diagnóstico grátis em 48 horas úteis, 7 dias de app, ou assinatura imediata</small></div></li>
       <li><span>2</span><div><b>Escolha o caminho</b><small>Você mesmo no app, ou a gente monta tudo</small></div></li>
       <li><span>3</span><div><b>Sua loja gira</b><small>Menos estoque parado, menos venda perdida</small></div></li>
     </ol>
@@ -868,12 +886,16 @@ footer{border-top:1px solid var(--line-d)}
         </div>
         <div aria-live="polite"><div class="price"><span id="appPrice">R$ 37,42</span><small>/mês</small></div><p class="price-note" id="appNote">R$ 449 por ano · economize 25%</p></div>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Produtos parados, validade e o que vai faltar</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clientes sumidos e simulador de desconto</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Produtos parados; validade e o que vai faltar, com validade e estoque na planilha</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Clientes sumidos (com nome e telefone) e simulador de desconto (com os custos)</li>
           <li id="appExtra"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Relatório em PDF e mensagens prontas no WhatsApp</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Não renova sozinho: sem surpresa no cartão</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#047857" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Não renova sozinho: sem surpresa no cartão, cancelar é não renovar</li>
         </ul>
-        <a class="btn btn-line" href="#app">Testar 7 dias grátis</a>
+        <div class="plan-cta">
+          <a class="btn btn-amber" id="appCta" href="app/?plano=anual">Assinar o plano Anual</a>
+          <p class="plan-alt">ou <a href="#app">testar 7 dias grátis</a> antes de decidir</p>
+          <p class="pay-note"><b>Como paga:</b> dentro do app, depois de entrar com seu e-mail, você escolhe o período e paga por <b>Pix ou cartão de crédito ou débito</b> pelo link de pagamento, e toca em “Já paguei”. A liberação acontece em <b>até 1 dia útil</b> após a confirmação. Quem começa pelo teste paga do mesmo jeito quando os 7 dias acabam — nada é cobrado sozinho.</p>
+        </div>
       </article>
 
       <div class="plan-hl" data-reveal="2">
@@ -882,19 +904,20 @@ footer{border-top:1px solid var(--line-d)}
           <div class="seg-ctl dark" role="group" aria-label="Tamanho da operação" data-ctl="sob">
             <button type="button" data-v="loja" aria-pressed="true">1 loja</button><button type="button" data-v="rede" aria-pressed="false">Mais de uma loja</button>
           </div>
-          <div aria-live="polite"><div class="price"><span id="sobPrice">R$ 1.990</span></div><p class="price-note" id="sobNote">pagamento único · <b style="color:var(--am)">R$ 1.393</b> para os 5 primeiros</p></div>
+          <div aria-live="polite"><div class="price"><span id="sobPrice">R$ 1.990</span></div><p class="price-note" id="sobNote">pagamento único · <b style="color:var(--am)">R$ 1.393</b> para os 5 primeiros que fecharem (depoimento opcional)</p></div>
           <ul id="sobList">
             <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Planilha organizada e um modelo fácil de preencher</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Vendas, estoque e equipe na mesma tela do celular</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Produtos dormindo, em falta e ranking de vendedores</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="sobTrein">Treinamento presencial de 1 hora, com vídeo e guia</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="sobTrein">Treinamento presencial de 1 hora na sua loja (Taboão da Serra e Sorocaba), com vídeo e guia em PDF</span></li>
           </ul>
+          <p class="pk-extra" id="sobEscopo">Vale para 1 loja (um endereço). Prazo de 7 a 15 dias úteis, contados da entrega da planilha completa. Fora de Taboão da Serra e Sorocaba, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar, sem surpresa.</p>
           <a class="btn btn-amber js-wa" id="sobCta" data-msg="Olá! Tenho interesse no painel sob medida para a minha loja." href="#contato">Quero o painel sob medida</a>
-          <p class="pk-extra">Depois, se quiser: <b>acompanhamento mensal por R$ 197/mês</b>, com atualizações, ajustes e um indicador novo por mês.</p>
+          <p class="pk-extra">Depois, se quiser: <b>acompanhamento mensal por R$ 197/mês</b> — atualizações, ajustes pequenos e <b>um indicador novo por mês</b>, a partir dos dados que você já envia. Não inclui loja nova nem troca de sistema. Sem renovação automática: cancelar é não renovar o mês seguinte.</p>
         </article>
       </div>
     </div>
-    <p class="disc">Preços em reais. O desconto de lançamento vale para os 5 primeiros lojistas que fecharem o painel sob medida.</p>
+    <p class="disc">Preços em reais. O desconto de lançamento de 30% vale para os 5 primeiros lojistas que fecharem o painel sob medida, na ordem de fechamento; depoimento é opcional e nunca condição para o desconto. Pagamento do app por Pix ou cartão de crédito ou débito, dentro do app; liberação em até 1 dia útil após a confirmação.</p>
   </section>
 
   <!-- ================= DÚVIDAS ================= -->
@@ -902,14 +925,18 @@ footer{border-top:1px solid var(--line-d)}
     <div class="box" data-reveal>
       <h2>Perguntas <span class="it">frequentes</span></h2>
       <div class="faq-grid">
-      <details open><summary>Preciso ter um sistema de vendas?</summary><p>Não. Uma planilha de vendas já basta. Se você tiver um sistema, usamos o relatório exportado dele.</p></details>
-      <details><summary>Minha planilha é uma bagunça. Serve?</summary><p>Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher.</p></details>
-      <details><summary>Meus dados ficam seguros?</summary><p>Sim. O painel abre só para quem você autorizar. Seus dados são usados só para montar o seu painel, não são compartilhados com ninguém e são apagados quando você pedir, como prevê a LGPD.</p></details>
-      <details><summary>Como é o treinamento?</summary><p>Presencial, na sua loja. Mostramos como lançar as vendas, como ler o painel e o que fazer com cada número. Você também recebe um vídeo e um guia impresso para consultar depois.</p></details>
-      <details><summary>Quanto tempo leva?</summary><p>O diagnóstico grátis sai em até 48 horas. O painel completo fica pronto entre 7 e 15 dias, conforme o plano.</p></details>
-      <details><summary>Qual a diferença entre o painel sob medida e o Giro App?</summary><p>No painel sob medida, a gente organiza a sua planilha, monta o painel e treina você na loja. O Giro App é o caminho rápido: você mesmo sobe a planilha e vê os números na hora, por assinatura de R$ 49,90 por mês, ou menos nos planos semestral e anual.</p></details>
-      <details><summary>Como funciona o teste grátis do app?</summary><p>Você coloca seu e-mail, recebe um código de acesso e já entra. São 7 dias com tudo liberado, sem cartão e sem compromisso. Depois, se quiser continuar, escolhe um plano.</p></details>
-      <details><summary>Atendem a minha cidade?</summary><p>Estamos em Taboão da Serra e Sorocaba (SP). O painel e o diagnóstico funcionam a distância para qualquer cidade; o treinamento presencial combinamos caso a caso.</p></details>
+      <details open><summary>Preciso ter um sistema de vendas?</summary><p>Não. Uma planilha de vendas já basta para começar: produtos parados, ranking de vendas e melhor dia saem dela. Cada leitura a mais pede um dado a mais — <b>lucro e margem</b> pedem os custos; <b>validade vencendo</b> pede a coluna de validade; <b>o que vai faltar</b> pede o estoque atual; <b>clientes sumidos</b> pedem nome e telefone do cliente. Se você tiver um sistema, usamos o relatório exportado dele.</p></details>
+      <details><summary>Minha planilha é uma bagunça. Serve?</summary><p>Serve. Organizar faz parte do serviço, e você sai com uma planilha padrão, mais fácil de preencher. Se faltar algum dado importante, a gente avisa o que faltou em vez de inventar número.</p></details>
+      <details><summary>Como funciona o diagnóstico grátis?</summary><p>Você manda a planilha pelo WhatsApp (Excel, CSV ou Google Planilhas exportado, até 10 MB) e recebe em até <b>48 horas úteis</b> os 3 principais achados, por mensagem. Antes de enviar, retire senhas, dados bancários, CPF e telefones que não sejam necessários. A planilha é usada só para o diagnóstico, acessada só pelos sócios do Giro e apagada em até 30 dias depois do resultado — ou antes, se você pedir.</p></details>
+      <details><summary>Meus dados ficam seguros?</summary><p>O painel abre só com o seu login. As planilhas ficam guardadas no Supabase (serviço de banco de dados) e só são acessadas por você e, quando necessário para suporte ou diagnóstico, pelos sócios do Giro. Não vendemos seus dados. Você pode pedir uma cópia e a exclusão a qualquer momento, como prevê a LGPD — os detalhes estão em <a href="privacidade.html">privacidade e termos</a>.</p></details>
+      <details><summary>Como funciona o teste grátis do app?</summary><p>Você coloca seu e-mail, recebe um código de acesso e já entra — confira também spam e promoções. São 7 dias com tudo liberado, sem cartão. No 8º dia o acesso pausa, nada é cobrado e suas planilhas continuam guardadas.</p></details>
+      <details><summary>Como pago depois do teste? Posso assinar direto?</summary><p>Pode assinar direto, sem passar pelo teste: escolha o período nos planos e toque em “Assinar”. Dentro do app, o pagamento é por <b>Pix ou cartão de crédito ou débito</b>, pelo link de pagamento; depois de pagar, toque em “Já paguei — avisar o Giro”. A liberação acontece em <b>até 1 dia útil</b> após a confirmação do pagamento, e você recebe a confirmação por e-mail ou WhatsApp. Quem começa pelo teste paga do mesmo jeito quando os 7 dias acabam.</p></details>
+      <details><summary>Renova sozinho? Como cancelo? E reembolso?</summary><p>Não há renovação automática em nenhum plano: <b>cancelar é simplesmente não renovar</b>, sem multa e sem precisar avisar, e o acesso vale até o fim do período já pago. Se desistir em até <b>7 dias corridos</b> da confirmação do pagamento, devolvemos o valor integral pelo mesmo meio de pagamento. Depois desse prazo, não há reembolso proporcional — o acesso segue até o fim do período — exceto se o Giro não entregar o que foi contratado.</p></details>
+      <details><summary>Como são as 5 vagas de lançamento?</summary><p>Os 5 primeiros lojistas que <b>fecharem</b> o painel sob medida, na ordem de fechamento, pagam 30% a menos. A vaga se confirma no fechamento, não na conversa. Se depois você quiser contar como foi, a gente publica com a sua autorização — mas o depoimento é <b>opcional</b>: quem não quiser, mantém o desconto do mesmo jeito.</p></details>
+      <details><summary>Como é o treinamento do painel sob medida?</summary><p>Presencial, na sua loja, em Taboão da Serra e Sorocaba (1 hora para 1 loja; 2 horas para mais de uma). Mostramos como lançar as vendas, como ler o painel e o que fazer com cada número, e você fica com um vídeo e um guia em PDF. Fora dessas cidades, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar.</p></details>
+      <details><summary>Quanto tempo leva?</summary><p>O diagnóstico grátis sai em até 48 horas úteis depois que a planilha chega. O painel sob medida fica pronto entre 7 e 15 dias úteis, contados da entrega da planilha completa.</p></details>
+      <details><summary>Qual a diferença entre o painel sob medida e o Giro App?</summary><p>No painel sob medida, a gente organiza a sua planilha, monta o painel e treina você na loja (R$ 1.990 para 1 loja; R$ 3.990 para até 3 lojas). O Giro App é o caminho rápido: você mesmo sobe a planilha e vê os números na hora, por R$ 49,90 por mês, ou menos nos planos semestral e anual.</p></details>
+      <details><summary>Atendem a minha cidade?</summary><p>Estamos em Taboão da Serra e Sorocaba (SP). O diagnóstico, o app e o painel funcionam a distância para qualquer cidade; o treinamento presencial é nessas duas cidades, e fora delas combinamos vídeo ou deslocamento antes de fechar.</p></details>
       </div>
     </div>
   </section>
@@ -925,9 +952,9 @@ footer{border-top:1px solid var(--line-d)}
       
     </svg><svg width="56" height="56" aria-hidden="true" style="position:absolute;left:38px;top:38px" viewBox="60 38 392 392"><defs><linearGradient id="gaSeal" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#047857"/><stop offset=".55" stop-color="#10B981"/><stop offset="1" stop-color="#6EE7B7"/></linearGradient></defs><path d="M352.4 141.1 A150 150 0 1 1 282.0 108.3" fill="none" stroke="url(#gaSeal)" stroke-width="36" stroke-linecap="round"/><rect class="" x="180.4" y="278.0" width="38" height="78" rx="16" fill="#F4F2EE"/><rect class="" x="240.4" y="224.0" width="38" height="132" rx="16" fill="#F4F2EE"/><rect x="300.4" y="120" width="38" height="236" rx="16" fill="#FBBF24"/><path d="M319.4 58 L363.4 124 L275.4 124 Z" fill="#FBBF24" stroke="#FBBF24" stroke-width="10" stroke-linejoin="round"/></svg></div>
     <h2 data-reveal>Mande sua planilha. Em até 15 dias, sua loja <span class="it" style="color:var(--em)">gira.</span></h2>
-    <p data-reveal="2">Lançamento: os <strong>5 primeiros lojistas pagam 30% a menos</strong> no painel sob medida em troca de um depoimento sobre o resultado.</p>
+    <p data-reveal="2">Lançamento: os <strong>5 primeiros lojistas que fecharem pagam 30% a menos</strong> no painel sob medida. Depoimento depois, só se você quiser — nunca é condição para o desconto.</p>
     <a class="shine js-wa" data-msg="Olá! Vim pelo site do Giro e quero saber mais." href="#contato" data-reveal="3" aria-label="Conversar com o Giro no WhatsApp"><span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke="#34D399" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="8.5" cy="10.5" r="1.2" fill="#34D399"/><circle cx="12" cy="10.5" r="1.2" fill="#34D399"/><circle cx="15.5" cy="10.5" r="1.2" fill="#34D399"/></svg>Chamar no WhatsApp</span></a>
-    <span class="sign">Diagnóstico grátis, sem compromisso.</span>
+    <span class="sign">Diagnóstico grátis em até 48 horas úteis, sem compromisso.</span>
     <noscript><p class="sign">Sem JavaScript? Fale com a gente por e-mail: <a href="mailto:marcos7ut@gmail.com">marcos7ut@gmail.com</a></p></noscript>
   </div>
 </section>
@@ -1044,7 +1071,7 @@ footer{border-top:1px solid var(--line-d)}
     const parado = est * par / 100, perdido = fal * tic * 52;
     $('#o-est').textContent = brl.format(est); $('#o-par').textContent = par + '%';
     $('#o-fal').textContent = fal + (fal === 1 ? ' venda' : ' vendas'); $('#o-tic').textContent = brl.format(tic);
-    $('#o-parado').textContent = brl.format(parado); $('#o-perdido').textContent = brl.format(perdido); $('#o-total').textContent = brl.format(parado + perdido);
+    $('#o-parado').textContent = brl.format(parado); $('#o-perdido').textContent = brl.format(perdido);
     ids.forEach(i => paint(inp[i]));
   };
   ids.forEach(i => inp[i].addEventListener('input', sim)); sim();
@@ -1055,43 +1082,43 @@ footer{border-top:1px solid var(--line-d)}
     { id: 'moda', art: 'uma loja de', nome: 'Moda', img: 'giro-moda.webp', alt: 'Loja de roupas com araras, calças dobradas e sapatos em prateleiras', tint: '#FCE7F3', ink: '#9D174D',
       ico: 'M12 6a2 2 0 1 1 2 2c-1 .5-2 1-2 2v1M12 11L3 17.5h18z',
       dor: 'A coleção passada ocupa a vitrine e o caixa, e eu só percebo na liquidação.',
-      itens: ['Peças dormindo há mais de 30 dias, por tamanho e cor', 'Quais vendedores convertem mais e com que ticket', 'O dia e o horário em que a loja realmente vende'],
+      itens: ['Peças dormindo há mais de 30 dias — por tamanho e cor, se a planilha traz esses dados', 'Quais vendedores convertem mais e com que ticket (com a coluna de vendedor)', 'O dia em que a loja realmente vende — e o horário, se a planilha traz a hora da venda'],
       kpis: [['Peças paradas', '148'], ['Ticket médio', 'R$ 182'], ['Melhor dia', 'Sábado']],
       grafico: 'VENDAS POR DIA DA SEMANA', eixo: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'], barras: [[38, M], [42, M], [40, M], [51, M], [70, M], [100, G], [24, M]],
       alerta: 'Jaqueta corta-vento: 23 peças sem venda há 45 dias' },
     { id: 'mercado', art: 'um', nome: 'Mercadinho', img: 'giro-mercado.webp', alt: 'Corredor de mercado com prateleiras cheias de arroz e grãos', tint: '#FEF3C7', ink: '#92400E',
       ico: 'M3 4h3l2.5 11h10L21 8H8M10 20h.01M18 20h.01',
       dor: 'O que mais gira acaba no fim de semana e o cliente compra no vizinho.',
-      itens: ['Itens com risco de faltar antes da próxima entrega', 'Margem por categoria, não só faturamento', 'Produtos perto do vencimento que precisam de oferta já'],
+      itens: ['Itens com risco de faltar antes da próxima entrega (precisa do estoque atual)', 'Margem por categoria, não só faturamento (precisa dos custos)', 'Produtos perto do vencimento que precisam de oferta já (precisa da validade)'],
       kpis: [['Risco de faltar', '12 itens'], ['Margem média', '21%'], ['Vencem em 7 dias', '37']],
       grafico: 'RANKING DE MARGEM', eixo: ['Pães', 'Frios', 'Doces', 'Grãos', 'Carne', 'Refri', 'Leite'], barras: [[92, G], [74, M], [66, M], [58, M], [40, M], [33, M], [18, R]],
       alerta: 'Leite integral acaba na sexta no ritmo atual' },
     { id: 'farmacia', art: 'uma', nome: 'Farmácia', img: 'giro-farmacia.webp', alt: 'Prateleiras de farmácia com caixas e frascos de remédios', tint: '#D1FAE5', ink: '#065F46',
       ico: 'M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z',
-      dor: 'Faltou o remédio de uso contínuo e o cliente fiel mudou de farmácia.',
-      itens: ['Clientes de uso contínuo que não voltaram no mês', 'Estoque mínimo dos medicamentos de maior saída', 'Vendas por balconista e por convênio'],
+      dor: 'Faltou o item que o cliente compra todo mês e ele mudou de farmácia.',
+      itens: ['Clientes que compravam todo mês e não voltaram (precisa de nome e telefone do cliente)', 'Itens de maior saída com risco de faltar (precisa do estoque atual)', 'Vendas por balconista, se a planilha traz quem atendeu'],
       kpis: [['Clientes sumidos', '64'], ['Abaixo do mínimo', '19'], ['Receitas no mês', '412']],
-      grafico: 'CLIENTES DE USO CONTÍNUO POR MÊS', eixo: ['Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out'], barras: [[80, M], [84, M], [82, M], [79, M], [71, M], [66, R], [60, R]],
-      alerta: '64 clientes de uso contínuo não compraram este mês' },
+      grafico: 'CLIENTES QUE VOLTAM TODO MÊS', eixo: ['Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out'], barras: [[80, M], [84, M], [82, M], [79, M], [71, M], [66, R], [60, R]],
+      alerta: '64 clientes que compravam todo mês não voltaram' },
     { id: 'pet', art: 'um', nome: 'Pet shop', img: 'giro-pet.webp', alt: 'Gato sentado sobre sacos de ração empilhados em um pet shop', tint: '#E0E7FF', ink: '#3730A3',
       ico: 'M5 9a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M8.5 6a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M12.5 6a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M16 9a1.5 2 0 1 0 3 0a1.5 2 0 1 0-3 0M12 12c-3 0-5.5 3.5-5.5 5.5 0 1.5 1.2 2.5 2.7 2.5 1.2 0 1.8-.6 2.8-.6s1.6.6 2.8.6c1.5 0 2.7-1 2.7-2.5 0-2-2.5-5.5-5.5-5.5z',
       dor: 'A ração de 15 kg acaba no sábado e o tutor não espera até segunda.',
-      itens: ['Quando cada cliente deve voltar para recomprar', 'Horários ociosos da agenda de banho e tosa', 'Produtos que saem juntos, para montar combos'],
-      kpis: [['Recompras na semana', '87'], ['Agenda ociosa', '31%'], ['Combo campeão', 'Ração + petisco']],
-      grafico: 'OCUPAÇÃO DA AGENDA POR DIA', eixo: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'], barras: [[45, M], [38, M], [52, M], [60, M], [78, M], [100, G], [20, R]],
+      itens: ['Quando cada cliente deve voltar para recomprar (precisa de nome e telefone do cliente)', 'Ração e itens de giro com risco de faltar (precisa do estoque atual)', 'Produtos que saem juntos, para montar combos'],
+      kpis: [['Recompras na semana', '87'], ['Risco de faltar', '9 itens'], ['Combo campeão', 'Ração + petisco']],
+      grafico: 'VENDAS POR DIA DA SEMANA', eixo: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'], barras: [[45, M], [38, M], [52, M], [60, M], [78, M], [100, G], [20, R]],
       alerta: '18 tutores devem recomprar ração até sábado' },
     { id: 'food', art: 'uma', nome: 'Lanchonete', img: 'giro-food.webp', alt: 'Hambúrgueres com batata frita servidos em tábuas de madeira', tint: '#FFEDD5', ink: '#9A3412',
       ico: 'M4 10a8 5 0 0 1 16 0zM3 13h18M4 16h16v1a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z',
-      dor: 'Compro insumo no feeling e jogo comida fora toda semana.',
-      itens: ['Pratos que mais vendem e os que só dão trabalho', 'Movimento por hora para montar a escala', 'Custo do insumo comparado ao preço de venda'],
+      dor: 'Compro ingrediente no achismo e jogo comida fora toda semana.',
+      itens: ['Pratos que mais vendem e os que só dão trabalho', 'Movimento por hora, se a planilha traz a hora do pedido', 'Margem por prato, quando a planilha traz o custo dos ingredientes'],
       kpis: [['Prato campeão', 'X-tudo'], ['Horário de pico', '19h–21h'], ['Desperdício no mês', 'R$ 1,2 mil']],
       grafico: 'PEDIDOS POR HORA', eixo: ['11h', '13h', '15h', '17h', '19h', '21h', '23h'], barras: [[40, M], [58, M], [16, M], [24, M], [88, A], [100, A], [42, M]],
       alerta: 'Alface: comprada 40% acima do que foi usado na semana' },
     { id: 'obra', art: 'uma loja de', nome: 'Construção', img: 'giro-obra.webp', alt: 'Estante cheia de tubos e barras de metal', tint: '#E7E5E4', ink: '#44403C',
       ico: 'M3 5h18v14H3zM3 9.7h18M3 14.3h18M9 5v4.7M15 5v4.7M6 9.7v4.6M12 9.7v4.6M18 9.7v4.6M9 14.3V19M15 14.3V19',
       dor: 'Tenho capital preso em item pesado que não sai, enquanto falta o básico.',
-      itens: ['Curva ABC: os poucos itens que trazem a maior parte da receita', 'Itens dormindo que ocupam espaço e dinheiro', 'Clientes de obra que pararam de comprar'],
-      kpis: [['Capital parado', 'R$ 84 mil'], ['Itens curva A', '126'], ['Obras ativas', '43']],
+      itens: ['Curva ABC: os poucos itens que trazem a maior parte da receita', 'Itens dormindo que ocupam espaço e dinheiro', 'Clientes que pararam de comprar (precisa de nome e telefone do cliente)'],
+      kpis: [['Capital parado', 'R$ 84 mil'], ['Itens curva A', '126'], ['Clientes sumidos', '43']],
       grafico: 'RANKING DE RECEITA', eixo: ['Areia', 'Ferro', 'Tubos', 'Fios', 'Tinta', 'Telha', 'Pisos'], barras: [[100, G], [64, M], [41, M], [28, M], [17, M], [11, M], [6, R]],
       alerta: 'Porcelanato 90×90: R$ 22 mil parados há 120 dias' }
   ];
@@ -1154,20 +1181,20 @@ footer{border-top:1px solid var(--line-d)}
       dep.append(el);
     }
     $('#depTxt').innerHTML = livres > 0
-      ? `<b>${livres === 1 ? 'Resta 1 vaga.' : `Restam ${livres} vagas.`}</b> Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.`
+      ? `<b>${livres === 1 ? 'Resta 1 vaga.' : `Restam ${livres} vagas.`}</b> A vaga se confirma quando o painel é fechado, e o depoimento é opcional. Comece pelo diagnóstico grátis: se o painel não fizer sentido para a sua loja, você não paga nada.`
       : '<b>As vagas de lançamento acabaram.</b> O diagnóstico grátis continua valendo para qualquer loja.';
   }
 
   /* Planos: seletores de período (app) e tamanho (sob medida) */
   const brl2 = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
   const APP = {
-    m: { preco: 49.90, nota: 'cobrado todo mês · cancele quando quiser', extra: false },
-    s: { preco: 249 / 6, nota: 'R$ 249 a cada 6 meses · economize 17%', extra: true },
-    a: { preco: 449 / 12, nota: 'R$ 449 por ano · economize 25%', extra: true }
+    m: { preco: 49.90, nota: 'R$ 49,90 por mês · sem renovação automática', extra: false, nome: 'Mensal', slug: 'mensal' },
+    s: { preco: 249 / 6, nota: 'R$ 249 a cada 6 meses · economize 17%', extra: true, nome: 'Semestral', slug: 'semestral' },
+    a: { preco: 449 / 12, nota: 'R$ 449 por ano · economize 25%', extra: true, nome: 'Anual', slug: 'anual' }
   };
   const SOB = {
-    loja: { preco: 1990, trein: 'Treinamento presencial de 1 hora, com vídeo e guia', msg: 'Olá! Tenho interesse no painel sob medida para a minha loja.' },
-    rede: { preco: 3990, trein: 'Comparação entre lojas e treinamento presencial de 2 horas', msg: 'Olá! Tenho mais de uma loja e quero saber do painel sob medida.' }
+    loja: { preco: 1990, trein: 'Treinamento presencial de 1 hora na sua loja (Taboão da Serra e Sorocaba), com vídeo e guia em PDF', escopo: 'Vale para 1 loja (um endereço). Prazo de 7 a 15 dias úteis, contados da entrega da planilha completa. Fora de Taboão da Serra e Sorocaba, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar, sem surpresa.', msg: 'Olá! Tenho interesse no painel sob medida para a minha loja.' },
+    rede: { preco: 3990, trein: 'Comparação entre lojas e treinamento presencial de 2 horas (Taboão da Serra e Sorocaba), com vídeo e guia em PDF', escopo: 'Vale para até 3 lojas; acima disso, a gente orça antes de fechar. Prazo de 7 a 15 dias úteis, contados da entrega das planilhas completas. Fora de Taboão da Serra e Sorocaba, o treinamento é por vídeo — ou presencial com o deslocamento combinado antes de fechar, sem surpresa.', msg: 'Olá! Tenho mais de uma loja e quero saber do painel sob medida.' }
   };
   const ctl = (name, fn) => {
     const g = document.querySelector(`[data-ctl="${name}"]`); if (!g) return;
@@ -1178,11 +1205,22 @@ footer{border-top:1px solid var(--line-d)}
   ctl('app', v => {
     const o = APP[v]; $('#appPrice').textContent = brl2.format(o.preco); $('#appNote').textContent = o.nota;
     $('#appExtra').style.display = o.extra ? '' : 'none';
+    const cta = $('#appCta'); cta.href = 'app/?plano=' + o.slug; cta.textContent = 'Assinar o plano ' + o.nome;
   });
   ctl('sob', v => {
-    const o = SOB[v]; $('#sobPrice').textContent = brl.format(o.preco); $('#sobTrein').textContent = o.trein;
-    $('#sobNote').innerHTML = `pagamento único · <b style="color:var(--am)">${brl.format(Math.round(o.preco * 0.7))}</b> para os 5 primeiros`;
+    const o = SOB[v]; $('#sobPrice').textContent = brl.format(o.preco); $('#sobTrein').textContent = o.trein; $('#sobEscopo').textContent = o.escopo;
+    $('#sobNote').innerHTML = `pagamento único · <b style="color:var(--am)">${brl.format(Math.round(o.preco * 0.7))}</b> para os 5 primeiros que fecharem (depoimento opcional)`;
     $('#sobCta').href = `https://wa.me/${WHATS}?text=${encodeURIComponent(o.msg)}`;
+  });
+
+  /* Entrada do app: o e-mail vai pela memória da aba, não pela barra de endereço */
+  const appForm = $('#appForm');
+  if (appForm) appForm.addEventListener('submit', e => {
+    const email = $('#appEmail').value.trim();
+    if (!email) return;
+    e.preventDefault();
+    try { sessionStorage.setItem('giro_email', email); } catch (_) {}
+    location.href = 'app/';
   });
 
   /* Menu do celular */
