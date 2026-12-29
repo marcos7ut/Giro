@@ -47,15 +47,15 @@ footer{text-align:center;color:var(--mu);font-size:13.5px;padding:0 16px 40px}
 
 <main>
   <h1>Privacidade e <i>termos de uso</i></h1>
-  <p class="data">Versão de 26/10/2026 · vale para o site e para o Giro App</p>
+  <p class="data">Versão de 29/12/2026 · vale para o site e para o Giro App</p>
 
   <section class="resumo">
     <h2>Resumo em 30 segundos</h2>
     <ul>
       <li>Usamos o seu e-mail e as planilhas que você envia <b>só para montar o seu painel</b>.</li>
-      <li>Ninguém além de você vê as suas planilhas. <b>Não vendemos nem compartilhamos</b> seus dados.</li>
+      <li>Suas planilhas ficam numa área privada, acessível pelo seu login. Os sócios do Giro só acessam quando necessário para diagnóstico ou suporte. <b>Não vendemos seus dados.</b></li>
       <li>Você pode <b>apagar suas planilhas e sua conta</b> a qualquer momento, direto no app.</li>
-      <li>O teste grátis dura 7 dias, sem cartão. Planos pagos <b>não renovam sozinhos</b>.</li>
+      <li>O teste grátis dura 7 dias, sem cartão; no 8º dia o acesso pausa e nada é cobrado. Planos pagos <b>não renovam sozinhos</b>: cancelar é não renovar.</li>
     </ul>
   </section>
 
@@ -67,13 +67,13 @@ footer{text-align:center;color:var(--mu);font-size:13.5px;padding:0 16px 40px}
 
   <section id="quem">
     <h2>1. Quem somos</h2>
-    <p>O Giro é um serviço de painéis de vendas para lojistas, mantido por Marcos Lima (Taboão da Serra, SP) e Fernando Henrique (Sorocaba, SP). Somos os responsáveis (controladores) pelos dados tratados no site e no app.</p>
+    <p>O Giro é um serviço de painéis de vendas para lojistas, mantido por Marcos Lima (Taboão da Serra, SP) e Fernando Henrique (Sorocaba, SP). Somos os responsáveis (controladores) pelos dados tratados no site e no app. Para qualquer assunto sobre seus dados, o canal é o e-mail <a href="mailto:marcos7ut@gmail.com">marcos7ut@gmail.com</a> — é por ele que respondemos pedidos de acesso, cópia, correção e exclusão.</p>
   </section>
 
   <section id="dados">
     <h2>2. Quais dados usamos e por quê</h2>
     <h3>No site</h3>
-    <p>O site não tem formulário de cadastro nem rastreadores de publicidade. Quando você digita o e-mail no campo de teste grátis, ele é apenas repassado para a tela de entrada do app. Os botões de WhatsApp abrem uma conversa com a gente; o que você mandar por lá é usado só para responder e fazer o diagnóstico.</p>
+    <p>O site não tem cadastro nem rastreadores de publicidade ou analytics. Quando você digita o e-mail no campo de teste grátis, ele é repassado para a tela de entrada do app sem ficar exposto na barra de endereço. Os botões de WhatsApp abrem uma conversa com a gente; o que você mandar por lá é usado só para responder e fazer o diagnóstico.</p>
     <p>Como em qualquer site, alguns serviços técnicos recebem dados básicos de conexão (endereço IP e tipo de navegador) quando a página abre: o GitHub Pages, que hospeda o site, e o Google Fonts, que entrega as fontes. Não usamos esses dados para identificar você.</p>
     <h3>No app</h3>
     <ul>
@@ -82,6 +82,8 @@ footer{text-align:center;color:var(--mu);font-size:13.5px;padding:0 16px 40px}
       <li><b>Dados do plano e de pagamento informados por você</b> (plano escolhido e forma de pagamento): para liberar o acesso. Não guardamos número de cartão.</li>
     </ul>
     <p>A base legal é a execução do serviço que você contratou ou pediu para testar (LGPD, art. 7º, V).</p>
+    <h3>Diagnóstico grátis pelo WhatsApp</h3>
+    <p>A planilha enviada para o diagnóstico é usada <b>só para fazer o diagnóstico</b>, acessada apenas pelos sócios do Giro, e <b>apagada em até 30 dias</b> depois do envio do resultado — ou antes, se você pedir. Antes de enviar, retire o que não é necessário: senhas, dados bancários, CPF e telefones que não sejam precisos para a leitura. O WhatsApp é um serviço da Meta e a conversa fica também nos aparelhos e nos sistemas dela, conforme as regras do próprio WhatsApp.</p>
     <h3>Dados de clientes da sua loja</h3>
     <p>Se a sua planilha tiver nomes e telefones dos seus clientes, <b>você</b> é o responsável por eles e o Giro só os processa para mostrar a você (por exemplo, quem não volta há 60 dias). Envie apenas dados que você tem o direito de usar.</p>
   </section>
@@ -89,19 +91,22 @@ footer{text-align:center;color:var(--mu);font-size:13.5px;padding:0 16px 40px}
   <section id="guarda">
     <h2>3. Onde os dados ficam e por quanto tempo</h2>
     <ul>
-      <li>Conta e planilhas ficam no Supabase, em uma área privada protegida por login: cada conta só enxerga os próprios arquivos.</li>
-      <li>Os e-mails com código de acesso são enviados pelo Brevo.</li>
-      <li>O app roda no Streamlit Community Cloud. Esses serviços podem guardar dados fora do Brasil, com as proteções de segurança deles.</li>
-      <li>Guardamos seus dados enquanto a conta existir. Se o plano vencer, suas planilhas continuam guardadas para quando você voltar; ao excluir a conta, tudo é apagado.</li>
+      <li>Conta e planilhas ficam no <b>Supabase</b> (banco de dados e armazenamento), em área privada protegida por login: cada conta só enxerga os próprios arquivos. Os sócios do Giro têm acesso administrativo e só o usam para diagnóstico, suporte e liberação de plano.</li>
+      <li>Os e-mails com código de acesso e resumo semanal são enviados pelo <b>Brevo</b>, que recebe seu e-mail para fazer o envio.</li>
+      <li>O app roda no <b>Streamlit Community Cloud</b>; o site é hospedado no <b>GitHub Pages</b> e as fontes vêm do <b>Google Fonts</b>. O pagamento por cartão é feito na página do provedor do link de pagamento: os dados do cartão vão para ele, não para o Giro — não guardamos número de cartão. Esses serviços podem processar dados fora do Brasil, com as proteções de segurança deles.</li>
+      <li>Guardamos seus dados enquanto a conta existir. Se o teste ou o plano vencer, suas planilhas continuam guardadas por <b>até 12 meses</b> para quando você voltar; depois disso, podem ser apagadas, com aviso prévio por e-mail.</li>
+      <li>Ao excluir a conta no app, planilhas e dados da conta são apagados. Cópias de segurança dos fornecedores podem levar <b>até 30 dias</b> para sair de circulação por completo.</li>
+      <li>A planilha do diagnóstico grátis segue a regra própria acima: apagada em até 30 dias depois do resultado.</li>
     </ul>
   </section>
 
   <section id="direitos">
     <h2>4. Seus direitos (LGPD)</h2>
-    <p>Você pode, a qualquer momento: saber quais dados temos sobre você, corrigi-los, pedir uma cópia, pedir a exclusão e retirar o consentimento.</p>
+    <p>Você pode, a qualquer momento: confirmar se tratamos dados seus, saber quais são, corrigi-los, pedir uma cópia (inclusive das planilhas que você enviou, para levar para outro lugar), pedir a exclusão, limitar o uso e retirar o consentimento quando ele for a base do tratamento.</p>
     <ul>
       <li><b>Apagar planilhas:</b> no app, aba <b>Planilhas</b> → Excluir.</li>
       <li><b>Apagar a conta inteira:</b> no app, aba <b>Conta</b> → Excluir minha conta e meus dados.</li>
+      <li><b>Cópia/exportação:</b> peça pelo e-mail abaixo que enviamos as planilhas que você subiu, no formato original.</li>
       <li>Para qualquer outro pedido, fale com a gente pelo contato abaixo. Respondemos em até 15 dias.</li>
     </ul>
   </section>
@@ -109,9 +114,16 @@ footer{text-align:center;color:var(--mu);font-size:13.5px;padding:0 16px 40px}
   <section id="termos">
     <h2>5. Termos de uso do app</h2>
     <h3>Teste grátis e planos</h3>
-    <p>Toda conta nova tem 7 dias de teste grátis, sem cartão. Depois, o acesso continua com um plano pago (mensal, semestral ou anual), liberado após a confirmação do pagamento. Não há renovação automática: se não renovar, o acesso ao painel é pausado. Os relatórios em PDF e as mensagens prontas fazem parte do teste e dos planos semestral e anual.</p>
+    <p>Toda conta nova tem 7 dias de teste grátis, sem cartão; no 8º dia o acesso pausa e nada é cobrado. Você pode assinar direto, sem passar pelo teste. Os planos do app são mensal (R$ 49,90), semestral (R$ 249) e anual (R$ 449), pagos dentro do app por <b>Pix ou cartão de crédito ou débito</b>, pelo link de pagamento. Depois de pagar, avise pelo botão “Já paguei — avisar o Giro”: a liberação acontece em <b>até 1 dia útil</b> após a confirmação do pagamento, e a confirmação é enviada por e-mail ou WhatsApp.</p>
+    <p><b>Sem renovação automática:</b> nenhum plano cobra sozinho. Cancelar é simplesmente não renovar, sem multa e sem precisar avisar; o acesso vale até o fim do período já pago e depois pausa, com as planilhas guardadas conforme a regra de retenção acima.</p>
+    <p><b>Reembolso:</b> se desistir em até 7 dias corridos da confirmação do pagamento, devolvemos o valor integral pelo mesmo meio de pagamento. Depois desse prazo, não há reembolso proporcional do período em curso — exceto se o Giro não entregar o que foi contratado, caso em que devolvemos a parte não entregue. Os relatórios em PDF fazem parte do teste e dos planos semestral e anual.</p>
+    <h3>Painel sob medida e vagas de lançamento</h3>
+    <p>O painel sob medida custa R$ 1.990 para 1 loja (um endereço) e R$ 3.990 para até 3 lojas; acima disso, orçamos antes de fechar. Inclui organização da planilha, montagem do painel, treinamento presencial em Taboão da Serra ou Sorocaba (fora dessas cidades: por vídeo, ou presencial com deslocamento combinado antes) e vídeo e guia em PDF. O prazo é de 7 a 15 dias úteis, contados da entrega da planilha completa. O acompanhamento mensal opcional custa R$ 197/mês, inclui atualizações, ajustes pequenos e um indicador novo por mês a partir dos dados já enviados, e também não renova sozinho.</p>
+    <p>As 5 vagas de lançamento dão 30% de desconto no painel sob medida aos 5 primeiros lojistas que fecharem, na ordem de fechamento. Depoimento é opcional e nunca condição para o desconto; só publicamos depoimento real, com autorização.</p>
+    <h3>Diagnóstico grátis</h3>
+    <p>O diagnóstico é gratuito e sem compromisso: você envia a planilha pelo WhatsApp (Excel, CSV ou Google Planilhas exportado, até 10 MB) e recebe os principais achados em até 48 horas úteis. Se a planilha estiver incompleta, avisamos o que faltou. A retenção e a privacidade da planilha enviada estão descritas na seção 2.</p>
     <h3>Os números do painel</h3>
-    <p>Os indicadores são calculados a partir da planilha que você envia. Se a planilha tiver erros, os números também terão. Use o painel como apoio às suas decisões e confira o que for importante com o seu controle financeiro. Simulações e estimativas não são garantia de resultado.</p>
+    <p>Os indicadores são calculados a partir da planilha que você envia, e cada leitura depende dos dados presentes nela: lucro e margem pedem custos; validade pede a coluna de validade; previsão de falta pede o estoque; clientes sumidos pedem nome e telefone. Se a planilha tiver erros ou lacunas, os números refletem isso. Use o painel como apoio às suas decisões e confira o que for importante com o seu controle financeiro. Simulações e estimativas não são garantia de resultado.</p>
     <h3>Uso correto</h3>
     <p>Não é permitido tentar acessar dados de outras contas, sobrecarregar o serviço ou usar o app para fins ilegais. Mantenha seu e-mail seguro, porque é por ele que chega o código de acesso. Podemos suspender contas que violem estes termos.</p>
     <h3>Mudanças</h3>

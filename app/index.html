@@ -44,12 +44,15 @@ iframe{position:fixed;top:-3px;left:-3px;width:calc(100% + 6px);height:calc(100%
 </head>
 <body>
 <div id="c" role="status" aria-live="polite"><img src="../icon-192.png" alt=""><b>giro<i>.</i></b><span id="m">Abrindo seu painel…</span><small id="s" hidden></small>
+<small>Confira spam e promoções se o código de acesso não chegar. <a href="../privacidade.html">Privacidade e termos</a></small>
 <noscript><span>O painel precisa de JavaScript ativado. <a href="https://meugiro.streamlit.app/">Abrir direto</a></span></noscript></div>
 <script>
 (function(){
   var APP = "https://meugiro.streamlit.app/";
   var c = document.getElementById("c"), m = document.getElementById("m"), s = document.getElementById("s");
   var q = new URLSearchParams(location.search); q.set("embed", "true"); q.append("embed_options", "dark_theme");
+  /* e-mail vindo do site pela memória da aba (sem passar pela barra de endereço) */
+  try { var em = sessionStorage.getItem("giro_email"); if (em && !q.has("email")) q.set("email", em); sessionStorage.removeItem("giro_email"); } catch (e) {}
   var f = document.createElement("iframe");
   f.src = APP + "?" + q.toString();
   f.title = "Giro — painel de vendas";
@@ -60,10 +63,10 @@ iframe{position:fixed;top:-3px;left:-3px;width:calc(100% + 6px);height:calc(100%
   /* o servidor gratuito "dorme" quando fica sem uso; avisamos em vez de deixar a pessoa olhando para a tela parada */
   setTimeout(function(){ if (done) return; m.textContent = "Ligando o servidor, pode levar até 1 minuto…"; s.hidden = false; s.textContent = "Isso só acontece no primeiro acesso depois de um tempo sem uso."; }, 6000);
   setTimeout(function(){ if (done) return; s.innerHTML = 'Demorando demais? <a href="' + APP + '" target="_blank" rel="noopener">Abrir o painel em outra aba</a>.'; }, 30000);
-  setTimeout(hide, 60000);
+  setTimeout(function(){ if (done) return; m.textContent = "Ainda ligando o servidor…"; s.hidden = false; s.innerHTML = 'Pode levar um pouco no primeiro acesso. <a href="' + APP + '" target="_blank" rel="noopener">Abrir o painel em outra aba</a>.'; }, 60000);
   /* tira o e-mail da barra de endereço depois de repassá-lo ao app */
   var u = new URL(location.href);
-  if (u.searchParams.has("email") && history.replaceState) { u.searchParams.delete("email"); history.replaceState(null, "", u.pathname + u.search + u.hash); }
+  if ((u.searchParams.has("email") || u.searchParams.has("plano")) && history.replaceState) { u.searchParams.delete("email"); u.searchParams.delete("plano"); history.replaceState(null, "", u.pathname + u.search + u.hash); }
 })();
 </script>
 </body>

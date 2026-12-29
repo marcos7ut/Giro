@@ -22,7 +22,7 @@
 
 ## Configuração rápida
 
-- **Número do WhatsApp:** constante `WHATS` no início do `<script>` de `index.html`. Os links são montados por JavaScript para o número não ficar exposto no HTML.
+- **Número do WhatsApp:** constante `WHATS` no início do `<script>` de `index.html`. Os links são montados por JavaScript; o número aparece no código da página (é o canal público de contato), só não fica escrito no texto visível.
 - **Endereço do app:** constante `APP` em `app/index.html`.
 - **Preços:** objetos `APP` e `SOB` no `<script>` de `index.html`, o HTML da seção `#planos` (valor inicial, para quem está sem JavaScript) e o bloco `application/ld+json` no `<head>`. Mantenha todos iguais.
 - **Depoimentos:** lista `DEPOIMENTOS` no início do `<script>`. Coloque só depoimentos reais, com autorização por escrito do cliente. `VAGAS_LIVRES` controla quantas vagas de lançamento aparecem abertas.
@@ -46,3 +46,8 @@ O site não usa cookies, analytics nem rastreadores de publicidade. A política 
 ---
 
 Feito por **Marcos Lima** (Taboão da Serra, SP) e **Fernando Henrique** (Sorocaba, SP).
+
+## Pendências conhecidas
+
+- **Medição de conversão:** o site não tem analytics nem rastreadores (decisão de privacidade e custo zero). Hoje, a origem do contato é identificada pela mensagem pré-preenchida do WhatsApp de cada seção. Se um dia for medir visitas/cliques, preferir ferramenta gratuita e sem cookies, e atualizar `privacidade.html` antes de ativar.
+- **Vagas de lançamento:** a regra pública é "5 primeiros que fecharem, 30% a menos, depoimento opcional". Ao fechar uma vaga, atualizar `VAGAS_LIVRES` em `index.html`.
